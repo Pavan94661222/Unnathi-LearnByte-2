@@ -1,0 +1,13 @@
+{
+  "date": "2026-04-24",
+  "wastage_items": [
+    { "ingredient": "Chicken", "category": "non_veg", "quantity_wasted": 2.5, "unit": "kg", "cost_lost": 550, "reason": "Low yield from supplier batch - excessive bones/fat", "expected_yield": 75, "actual_yield": 68 },
+    { "ingredient": "Tomato", "category": "veg", "quantity_wasted": 3, "unit": "kg", "cost_lost": 120, "reason": "Overripe, received soft batch", "expected_yield": 90, "actual_yield": 80 },
+    { "ingredient": "Fish (Surmai)", "category": "non_veg", "quantity_wasted": 0.8, "unit": "kg", "cost_lost": 384, "reason": "Trimming loss higher than expected", "expected_yield": 75, "actual_yield": 70 },
+    { "ingredient": "Paneer", "category": "veg", "quantity_wasted": 0.5, "unit": "kg", "cost_lost": 170, "reason": "Crumbled during cutting, poor texture batch", "expected_yield": 98, "actual_yield": 95 },
+    { "ingredient": "Milk", "category": "beverages", "quantity_wasted": 1.5, "unit": "litre", "cost_lost": 87, "reason": "Expired before use - over-ordered", "expected_yield": 100, "actual_yield": 88 },
+    { "ingredient": "Naan dough", "category": "veg", "quantity_wasted": 1, "unit": "kg", "cost_lost": 65, "reason": "Over-proofed, didn't rise properly", "expected_yield": 100, "actual_yield": 92 }
+  ],
+  "total_wastage_cost": 1376,
+  "wastage_percentage_of_consumption": 4.5
+}

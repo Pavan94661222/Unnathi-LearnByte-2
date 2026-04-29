@@ -1,0 +1,24 @@
+{
+  "date": "2026-04-24",
+  "items": [
+    { "ingredient": "Chicken", "category": "non_veg", "unit": "kg", "quantity": 25, "cost_per_unit": 220, "total_cost": 5500, "used_in": ["butter_chicken", "chicken_biryani", "tandoori_chicken"], "yield_percent": 68 },
+    { "ingredient": "Mutton", "category": "non_veg", "unit": "kg", "quantity": 8, "cost_per_unit": 650, "total_cost": 5200, "used_in": ["mutton_curry", "mutton_biryani"], "yield_percent": 72 },
+    { "ingredient": "Fish (Surmai)", "category": "non_veg", "unit": "kg", "quantity": 6, "cost_per_unit": 480, "total_cost": 2880, "used_in": ["fish_curry"], "yield_percent": 70 },
+    { "ingredient": "Paneer", "category": "veg", "unit": "kg", "quantity": 10, "cost_per_unit": 340, "total_cost": 3400, "used_in": ["paneer_tikka", "paneer_butter_masala", "shahi_paneer"], "yield_percent": 95 },
+    { "ingredient": "Onion", "category": "veg", "unit": "kg", "quantity": 20, "cost_per_unit": 35, "total_cost": 700, "used_in": ["all_gravies"], "yield_percent": 88 },
+    { "ingredient": "Tomato", "category": "veg", "unit": "kg", "quantity": 15, "cost_per_unit": 40, "total_cost": 600, "used_in": ["all_gravies"], "yield_percent": 90 },
+    { "ingredient": "Basmati Rice", "category": "veg", "unit": "kg", "quantity": 18, "cost_per_unit": 95, "total_cost": 1710, "used_in": ["biryani", "jeera_rice", "steamed_rice"], "yield_percent": 100 },
+    { "ingredient": "Cooking Oil", "category": "veg", "unit": "litre", "quantity": 8, "cost_per_unit": 140, "total_cost": 1120, "used_in": ["all_items"], "yield_percent": 100 },
+    { "ingredient": "Dal (Mixed)", "category": "veg", "unit": "kg", "quantity": 6, "cost_per_unit": 120, "total_cost": 720, "used_in": ["dal_makhani", "dal_tadka"], "yield_percent": 100 },
+    { "ingredient": "Cream", "category": "veg", "unit": "litre", "quantity": 5, "cost_per_unit": 260, "total_cost": 1300, "used_in": ["butter_chicken", "dal_makhani", "paneer_butter_masala"], "yield_percent": 100 },
+    { "ingredient": "Butter", "category": "veg", "unit": "kg", "quantity": 4, "cost_per_unit": 480, "total_cost": 1920, "used_in": ["naan", "butter_chicken", "dal_makhani"], "yield_percent": 100 },
+    { "ingredient": "Spices (Mixed)", "category": "veg", "unit": "kg", "quantity": 3, "cost_per_unit": 800, "total_cost": 2400, "used_in": ["all_items"], "yield_percent": 100 },
+    { "ingredient": "Milk", "category": "beverages", "unit": "litre", "quantity": 12, "cost_per_unit": 58, "total_cost": 696, "used_in": ["cold_coffee", "mango_lassi", "tea"], "yield_percent": 100 },
+    { "ingredient": "Coffee Powder", "category": "beverages", "unit": "kg", "quantity": 0.5, "cost_per_unit": 1200, "total_cost": 600, "used_in": ["cold_coffee", "hot_coffee"], "yield_percent": 100 },
+    { "ingredient": "Mango Pulp", "category": "beverages", "unit": "litre", "quantity": 3, "cost_per_unit": 180, "total_cost": 540, "used_in": ["mango_lassi", "mango_shake"], "yield_percent": 100 },
+    { "ingredient": "Soda/Lime", "category": "beverages", "unit": "units", "quantity": 40, "cost_per_unit": 15, "total_cost": 600, "used_in": ["fresh_lime_soda"], "yield_percent": 100 },
+    { "ingredient": "Sugar", "category": "beverages", "unit": "kg", "quantity": 5, "cost_per_unit": 45, "total_cost": 225, "used_in": ["beverages", "desserts"], "yield_percent": 100 },
+    { "ingredient": "Flour (Maida/Atta)", "category": "veg", "unit": "kg", "quantity": 10, "cost_per_unit": 42, "total_cost": 420, "used_in": ["naan", "roti", "desserts"], "yield_percent": 100 }
+  ],
+  "total_consumption_cost": 30531
+}

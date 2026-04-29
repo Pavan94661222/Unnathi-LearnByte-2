@@ -1,0 +1,33 @@
+{
+  "date": "2026-04-24",
+  "dishes": [
+    { "dish": "Butter Chicken", "id": "butter_chicken", "category": "non_veg", "price": 380, "quantity_sold": 42, "revenue": 15960 },
+    { "dish": "Chicken Biryani", "id": "chicken_biryani", "category": "non_veg", "price": 320, "quantity_sold": 38, "revenue": 12160 },
+    { "dish": "Tandoori Chicken", "id": "tandoori_chicken", "category": "non_veg", "price": 420, "quantity_sold": 15, "revenue": 6300 },
+    { "dish": "Fish Curry", "id": "fish_curry", "category": "non_veg", "price": 360, "quantity_sold": 12, "revenue": 4320 },
+    { "dish": "Mutton Curry", "id": "mutton_curry", "category": "non_veg", "price": 450, "quantity_sold": 8, "revenue": 3600 },
+    { "dish": "Mutton Biryani", "id": "mutton_biryani", "category": "non_veg", "price": 400, "quantity_sold": 10, "revenue": 4000 },
+    { "dish": "Paneer Tikka", "id": "paneer_tikka", "category": "veg", "price": 280, "quantity_sold": 22, "revenue": 6160 },
+    { "dish": "Paneer Butter Masala", "id": "paneer_butter_masala", "category": "veg", "price": 260, "quantity_sold": 18, "revenue": 4680 },
+    { "dish": "Shahi Paneer", "id": "shahi_paneer", "category": "veg", "price": 270, "quantity_sold": 10, "revenue": 2700 },
+    { "dish": "Dal Makhani", "id": "dal_makhani", "category": "veg", "price": 220, "quantity_sold": 25, "revenue": 5500 },
+    { "dish": "Dal Tadka", "id": "dal_tadka", "category": "veg", "price": 180, "quantity_sold": 15, "revenue": 2700 },
+    { "dish": "Veg Biryani", "id": "veg_biryani", "category": "veg", "price": 240, "quantity_sold": 12, "revenue": 2880 },
+    { "dish": "Jeera Rice", "id": "jeera_rice", "category": "veg", "price": 120, "quantity_sold": 30, "revenue": 3600 },
+    { "dish": "Naan", "id": "naan", "category": "veg", "price": 50, "quantity_sold": 120, "revenue": 6000 },
+    { "dish": "Roti", "id": "roti", "category": "veg", "price": 30, "quantity_sold": 80, "revenue": 2400 },
+    { "dish": "Raita", "id": "raita", "category": "veg", "price": 60, "quantity_sold": 40, "revenue": 2400 },
+    { "dish": "Gulab Jamun", "id": "gulab_jamun", "category": "veg", "price": 80, "quantity_sold": 35, "revenue": 2800 },
+    { "dish": "Cold Coffee", "id": "cold_coffee", "category": "beverages", "price": 150, "quantity_sold": 25, "revenue": 3750 },
+    { "dish": "Fresh Lime Soda", "id": "fresh_lime_soda", "category": "beverages", "price": 80, "quantity_sold": 30, "revenue": 2400 },
+    { "dish": "Mango Lassi", "id": "mango_lassi", "category": "beverages", "price": 120, "quantity_sold": 20, "revenue": 2400 },
+    { "dish": "Hot Coffee", "id": "hot_coffee", "category": "beverages", "price": 100, "quantity_sold": 15, "revenue": 1500 },
+    { "dish": "Tea", "id": "tea", "category": "beverages", "price": 50, "quantity_sold": 40, "revenue": 2000 }
+  ],
+  "total_revenue": 100210,
+  "summary": {
+    "veg_revenue": 41820,
+    "non_veg_revenue": 46340,
+    "beverages_revenue": 12050
+  }
+}

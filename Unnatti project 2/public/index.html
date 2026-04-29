@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Cost Tracker — Daily Intelligence</title>
+  <meta name="description" content="Daily food cost percentage tracker with AI-powered insights for restaurant owners">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">
+        <span class="logo-icon">🍽️</span>
+        <div>
+          <h1 class="logo-title">Food Cost Tracker</h1>
+          <p class="logo-sub">Daily Intelligence Agent</p>
+        </div>
+      </div>
+    </div>
+    <div class="header-center">
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-tab="dashboard" id="tab-dashboard">
+          <span class="tab-icon">📊</span> Dashboard
+        </button>
+        <button class="nav-tab" data-tab="entry" id="tab-entry">
+          <span class="tab-icon">📝</span> Data Entry
+        </button>
+        <button class="nav-tab" data-tab="reports" id="tab-reports">
+          <span class="tab-icon">📋</span> Reports
+        </button>
+        <button class="nav-tab" data-tab="settings" id="tab-settings">
+          <span class="tab-icon">⚙️</span> Settings
+        </button>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="date-picker">
+        <input type="date" id="report-date" class="date-input">
+      </div>
+      <button class="btn-generate" id="btn-generate-report">
+        <span class="btn-icon">🤖</span> Generate AI Report
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- ===== DASHBOARD TAB ===== -->
+    <section class="tab-content active" id="content-dashboard">
+
+      <!-- KPI Cards Row -->
+      <div class="kpi-row">
+        <div class="kpi-card" id="kpi-overall">
+          <div class="kpi-header">
+            <span class="kpi-label">Overall Food Cost</span>
+            <span class="kpi-badge" id="kpi-overall-badge">—</span>
+          </div>
+          <div class="kpi-value" id="kpi-overall-value">—%</div>
+          <div class="kpi-sub">Target: <span id="kpi-overall-target">35%</span></div>
+          <div class="kpi-bar-wrap">
+            <div class="kpi-bar" id="kpi-overall-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="kpi-card" id="kpi-revenue">
+          <div class="kpi-header">
+            <span class="kpi-label">Total Revenue</span>
+            <span class="kpi-badge badge-blue">POS</span>
+          </div>
+          <div class="kpi-value" id="kpi-revenue-value">₹—</div>
+          <div class="kpi-sub" id="kpi-revenue-sub">Yesterday's sales</div>
+        </div>
+
+        <div class="kpi-card" id="kpi-cost">
+          <div class="kpi-header">
+            <span class="kpi-label">Total Food Cost</span>
+            <span class="kpi-badge badge-amber">Kitchen</span>
+          </div>
+          <div class="kpi-value" id="kpi-cost-value">₹—</div>
+          <div class="kpi-sub" id="kpi-cost-sub">Consumption + Wastage</div>
+        </div>
+
+        <div class="kpi-card" id="kpi-wastage">
+          <div class="kpi-header">
+            <span class="kpi-label">Wastage</span>
+            <span class="kpi-badge badge-red" id="kpi-wastage-badge">—</span>
+          </div>
+          <div class="kpi-value" id="kpi-wastage-value">₹—</div>
+          <div class="kpi-sub" id="kpi-wastage-sub">Items wasted</div>
+        </div>
+      </div>
+
+      <!-- Category Breakdown + Alerts -->
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">📁 Category Breakdown</h2>
+          </div>
+          <div class="card-body" id="category-breakdown">
+            <!-- Dynamic -->
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">🚨 Spike Alerts</h2>
+          </div>
+          <div class="card-body" id="spike-alerts">
+            <div class="empty-state">No alerts yet — generate a report</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Analysis + Yield Issues -->
+      <div class="grid-2">
+        <div class="card card-ai">
+          <div class="card-header">
+            <h2 class="card-title">🤖 AI Analysis (Gemini)</h2>
+            <span class="ai-badge">Powered by Gemini</span>
+          </div>
+          <div class="card-body">
+            <div class="ai-output" id="ai-analysis">
+              <div class="empty-state">Click "Generate AI Report" to get Gemini analysis</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">📉 Yield Issues & Top Wastage</h2>
+          </div>
+          <div class="card-body" id="yield-wastage">
+            <div class="empty-state">Data will appear after report generation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DATA ENTRY TAB ===== -->
+    <section class="tab-content" id="content-entry">
+      <div class="entry-tabs">
+        <button class="entry-tab active" data-entry="consumption" id="entry-tab-consumption">🥬 Consumption</button>
+        <button class="entry-tab" data-entry="revenue" id="entry-tab-revenue">💰 Revenue</button>
+        <button class="entry-tab" data-entry="wastage" id="entry-tab-wastage">🗑️ Wastage</button>
+      </div>
+
+      <!-- Consumption Entry -->
+      <div class="entry-content active" id="entry-consumption">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">🥬 Ingredient Consumption Log</h2>
+            <button class="btn-sm" id="btn-add-consumption">+ Add Item</button>
+          </div>
+          <div class="card-body">
+            <div class="table-wrap">
+              <table class="data-table" id="consumption-table">
+                <thead>
+                  <tr>
+                    <th>Ingredient</th>
+                    <th>Category</th>
+                    <th>Qty</th>
+                    <th>Unit</th>
+                    <th>₹/Unit</th>
+                    <th>Total ₹</th>
+                    <th>Yield %</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="consumption-tbody"></tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="5"><strong>Total Consumption Cost</strong></td>
+                    <td colspan="3"><strong id="consumption-total">₹0</strong></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <button class="btn-primary" id="btn-save-consumption">💾 Save Consumption Data</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Revenue Entry -->
+      <div class="entry-content" id="entry-revenue">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">💰 POS Revenue by Dish</h2>
+            <button class="btn-sm" id="btn-add-revenue">+ Add Dish</button>
+          </div>
+          <div class="card-body">
+            <div class="table-wrap">
+              <table class="data-table" id="revenue-table">
+                <thead>
+                  <tr>
+                    <th>Dish</th>
+                    <th>Category</th>
+                    <th>Price ₹</th>
+                    <th>Qty Sold</th>
+                    <th>Revenue ₹</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="revenue-tbody"></tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="4"><strong>Total Revenue</strong></td>
+                    <td colspan="2"><strong id="revenue-total">₹0</strong></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <button class="btn-primary" id="btn-save-revenue">💾 Save Revenue Data</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wastage Entry -->
+      <div class="entry-content" id="entry-wastage">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">🗑️ Wastage & Yield Log</h2>
+            <button class="btn-sm" id="btn-add-wastage">+ Add Wastage</button>
+          </div>
+          <div class="card-body">
+            <div class="table-wrap">
+              <table class="data-table" id="wastage-table">
+                <thead>
+                  <tr>
+                    <th>Ingredient</th>
+                    <th>Category</th>
+                    <th>Qty Wasted</th>
+                    <th>Unit</th>
+                    <th>₹ Lost</th>
+                    <th>Reason</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="wastage-tbody"></tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="4"><strong>Total Wastage Cost</strong></td>
+                    <td colspan="3"><strong id="wastage-total">₹0</strong></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <button class="btn-primary" id="btn-save-wastage">💾 Save Wastage Data</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REPORTS TAB ===== -->
+    <section class="tab-content" id="content-reports">
+      <div class="card">
+        <div class="card-header">
+          <h2 class="card-title">📋 Report History</h2>
+        </div>
+        <div class="card-body" id="report-history">
+          <div class="empty-state">No reports generated yet</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SETTINGS TAB ===== -->
+    <section class="tab-content" id="content-settings">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">🎯 Food Cost Targets</h2>
+          </div>
+          <div class="card-body">
+            <div class="form-group">
+              <label>Overall Target (%)</label>
+              <input type="number" id="target-overall" class="form-input" value="35">
+            </div>
+            <div class="form-group">
+              <label>Veg Target (%)</label>
+              <input type="number" id="target-veg" class="form-input" value="30">
+            </div>
+            <div class="form-group">
+              <label>Non-Veg Target (%)</label>
+              <input type="number" id="target-nonveg" class="form-input" value="40">
+            </div>
+            <div class="form-group">
+              <label>Beverages Target (%)</label>
+              <input type="number" id="target-beverages" class="form-input" value="25">
+            </div>
+            <div class="form-group">
+              <label>Spike Alert Threshold (%)</label>
+              <input type="number" id="target-spike" class="form-input" value="3">
+            </div>
+            <button class="btn-primary" id="btn-save-targets">💾 Save Targets</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">🔗 n8n Integration</h2>
+          </div>
+          <div class="card-body">
+            <div class="integration-info">
+              <div class="info-row">
+                <span class="info-label">Webhook URL</span>
+                <code class="info-value">POST /api/n8n/trigger</code>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Schedule</span>
+                <code class="info-value">Daily at 7:00 AM</code>
+              </div>
+              <div class="info-row">
+                <span class="info-label">AI Model</span>
+                <code class="info-value">Gemini 2.0 Flash</code>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Notification</span>
+                <code class="info-value">WhatsApp via n8n</code>
+              </div>
+            </div>
+            <div class="n8n-guide">
+              <h3>Quick Setup</h3>
+              <ol>
+                <li>Install n8n: <code>npx n8n</code></li>
+                <li>Import <code>n8n/food-cost-tracker-workflow.json</code></li>
+                <li>Configure WhatsApp credentials</li>
+                <li>Activate the workflow</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loading-overlay">
+    <div class="loading-spinner">
+      <div class="spinner"></div>
+      <p class="loading-text">Generating AI Report...</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

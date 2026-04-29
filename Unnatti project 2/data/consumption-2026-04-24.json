@@ -1,0 +1,168 @@
+{
+  "date": "2026-04-24",
+  "items": [
+    {
+      "ingredient": "Chicken",
+      "category": "non_veg",
+      "quantity": 25,
+      "unit": "kg",
+      "cost_per_unit": 220,
+      "total_cost": 5500,
+      "yield_percent": 68
+    },
+    {
+      "ingredient": "Mutton",
+      "category": "non_veg",
+      "quantity": 8,
+      "unit": "kg",
+      "cost_per_unit": 650,
+      "total_cost": 5200,
+      "yield_percent": 72
+    },
+    {
+      "ingredient": "Fish (Surmai)",
+      "category": "non_veg",
+      "quantity": 6,
+      "unit": "kg",
+      "cost_per_unit": 480,
+      "total_cost": 2880,
+      "yield_percent": 70
+    },
+    {
+      "ingredient": "Paneer",
+      "category": "veg",
+      "quantity": 10,
+      "unit": "kg",
+      "cost_per_unit": 340,
+      "total_cost": 3400,
+      "yield_percent": 95
+    },
+    {
+      "ingredient": "Onion",
+      "category": "veg",
+      "quantity": 20,
+      "unit": "kg",
+      "cost_per_unit": 35,
+      "total_cost": 700,
+      "yield_percent": 88
+    },
+    {
+      "ingredient": "Tomato",
+      "category": "veg",
+      "quantity": 15,
+      "unit": "kg",
+      "cost_per_unit": 40,
+      "total_cost": 600,
+      "yield_percent": 90
+    },
+    {
+      "ingredient": "Basmati Rice",
+      "category": "veg",
+      "quantity": 18,
+      "unit": "kg",
+      "cost_per_unit": 95,
+      "total_cost": 1710,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Cooking Oil",
+      "category": "veg",
+      "quantity": 8,
+      "unit": "litre",
+      "cost_per_unit": 140,
+      "total_cost": 1120,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Dal (Mixed)",
+      "category": "veg",
+      "quantity": 6,
+      "unit": "kg",
+      "cost_per_unit": 120,
+      "total_cost": 720,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Cream",
+      "category": "veg",
+      "quantity": 5,
+      "unit": "litre",
+      "cost_per_unit": 260,
+      "total_cost": 1300,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Butter",
+      "category": "veg",
+      "quantity": 4,
+      "unit": "kg",
+      "cost_per_unit": 480,
+      "total_cost": 1920,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Spices (Mixed)",
+      "category": "veg",
+      "quantity": 3,
+      "unit": "kg",
+      "cost_per_unit": 800,
+      "total_cost": 2400,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Milk",
+      "category": "beverages",
+      "quantity": 12,
+      "unit": "litre",
+      "cost_per_unit": 58,
+      "total_cost": 696,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Coffee Powder",
+      "category": "beverages",
+      "quantity": 0.5,
+      "unit": "kg",
+      "cost_per_unit": 1200,
+      "total_cost": 600,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Mango Pulp",
+      "category": "beverages",
+      "quantity": 3,
+      "unit": "litre",
+      "cost_per_unit": 180,
+      "total_cost": 540,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Soda/Lime",
+      "category": "beverages",
+      "quantity": 40,
+      "unit": "units",
+      "cost_per_unit": 15,
+      "total_cost": 600,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Sugar",
+      "category": "beverages",
+      "quantity": 5,
+      "unit": "kg",
+      "cost_per_unit": 45,
+      "total_cost": 225,
+      "yield_percent": 100
+    },
+    {
+      "ingredient": "Flour (Maida/Atta)",
+      "category": "veg",
+      "quantity": 10,
+      "unit": "kg",
+      "cost_per_unit": 42,
+      "total_cost": 420,
+      "yield_percent": 100
+    }
+  ],
+  "total_consumption_cost": 30531
+}

@@ -1,0 +1,9 @@
+{
+  "overall": 35,
+  "categories": {
+    "veg": 30,
+    "non_veg": 40,
+    "beverages": 25
+  },
+  "spike_threshold": 3
+}
