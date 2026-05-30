@@ -1,5 +1,5 @@
 {
-  "name": "Food Cost Daily Tracker Agent",
+  "name": "Food Cost Daily Tracker Agent (TextMeBot)",
   "nodes": [
     {
       "parameters": {
@@ -16,247 +16,43 @@
       "name": "Daily 7AM Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [220, 300]
+      "position": [200, 300]
     },
     {
       "parameters": {
-        "method": "POST",
-        "url": "http://localhost:3000/api/n8n/trigger",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
-        },
-        "sendBody": true,
-        "bodyParameters": {
-          "parameters": [
-            {
-              "name": "date",
-              "value": "={{ $now.minus(1, 'day').toFormat('yyyy-MM-dd') }}"
-            }
-          ]
-        },
+        "httpMethod": "POST",
+        "path": "food-cost-report",
+        "options": {}
+      },
+      "id": "webhook-trigger",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [200, 500]
+    },
+    {
+      "parameters": {
+        "url": "=http://api.textmebot.com/send.php?recipient={{ $json.body.recipient }}&apikey={{ $json.body.apikey }}&text={{ encodeURIComponent($json.body.message) }}&json=yes",
+        "method": "GET",
         "options": {
-          "response": {
-            "response": {
-              "responseFormat": "json"
-            }
-          },
-          "timeout": 30000
+          "retryOnFail": true,
+          "maxRetries": 3,
+          "waitBetweenRetries": 5000
         }
       },
-      "id": "fetch-report",
-      "name": "Fetch Food Cost Report",
+      "id": "textmebot-send",
+      "name": "Send via TextMeBot",
       "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
-      "position": [440, 300]
-    },
-    {
-      "parameters": {
-        "jsCode": "// Process the food cost report data\nconst reportData = $input.first().json;\n\nconst overall = reportData.report_summary || reportData.full_report?.food_cost?.overall;\nconst hasAlerts = reportData.report_summary?.has_alerts || false;\nconst whatsappMessage = reportData.whatsapp_message || 'Report generated.';\nconst overallPercent = reportData.report_summary?.overall_percent || 0;\nconst target = reportData.report_summary?.target || 35;\nconst spikeCategories = reportData.report_summary?.spike_categories || [];\n\nreturn [{\n  json: {\n    has_alerts: hasAlerts,\n    overall_percent: overallPercent,\n    target: target,\n    spike_categories: spikeCategories,\n    whatsapp_message: whatsappMessage,\n    date: reportData.report_summary?.date || new Date().toISOString().split('T')[0],\n    raw_report: reportData\n  }\n}];"
-      },
-      "id": "process-data",
-      "name": "Process Report Data",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [660, 300]
-    },
-    {
-      "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict"
-          },
-          "conditions": [
-            {
-              "id": "condition-alert",
-              "leftValue": "={{ $json.has_alerts }}",
-              "rightValue": true,
-              "operator": {
-                "type": "boolean",
-                "operation": "equals",
-                "name": "filter.operator.equals"
-              }
-            }
-          ],
-          "combinator": "and"
-        },
-        "options": {}
-      },
-      "id": "check-alerts",
-      "name": "Has Spike Alert?",
-      "type": "n8n-nodes-base.if",
-      "typeVersion": 2,
-      "position": [880, 300]
-    },
-    {
-      "parameters": {
-        "jsCode": "// Format URGENT alert message for WhatsApp\nconst data = $input.first().json;\n\nconst message = `🚨 *FOOD COST SPIKE ALERT*\\n\\n${data.whatsapp_message}\\n\\n⏰ Report generated at: ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}\\n\\n_Sent via Food Cost Tracker Agent_`;\n\nreturn [{ json: { message, phone: '{{$env.WHATSAPP_PHONE}}', priority: 'high' } }];"
-      },
-      "id": "format-alert",
-      "name": "Format Alert Message",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [1100, 200]
-    },
-    {
-      "parameters": {
-        "jsCode": "// Format normal daily summary for WhatsApp\nconst data = $input.first().json;\n\nconst message = `📊 *Daily Food Cost Summary*\\n\\n${data.whatsapp_message}\\n\\n✅ All categories within target.\\n\\n_Sent via Food Cost Tracker Agent_`;\n\nreturn [{ json: { message, phone: '{{$env.WHATSAPP_PHONE}}', priority: 'normal' } }];"
-      },
-      "id": "format-normal",
-      "name": "Format Normal Summary",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [1100, 420]
-    },
-    {
-      "parameters": {
-        "method": "POST",
-        "url": "https://graph.facebook.com/v18.0/{{$env.WHATSAPP_PHONE_NUMBER_ID}}/messages",
-        "authentication": "predefinedCredentialType",
-        "nodeCredentialType": "whatsAppBusinessCloudApi",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
-        },
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "={\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"{{ $json.phone }}\",\n  \"type\": \"text\",\n  \"text\": {\n    \"body\": \"{{ $json.message }}\"\n  }\n}",
-        "options": {}
-      },
-      "id": "send-whatsapp-alert",
-      "name": "Send WhatsApp Alert",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
-      "position": [1320, 200],
-      "disabled": true
-    },
-    {
-      "parameters": {
-        "method": "POST",
-        "url": "https://graph.facebook.com/v18.0/{{$env.WHATSAPP_PHONE_NUMBER_ID}}/messages",
-        "authentication": "predefinedCredentialType",
-        "nodeCredentialType": "whatsAppBusinessCloudApi",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
-        },
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "={\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"{{ $json.phone }}\",\n  \"type\": \"text\",\n  \"text\": {\n    \"body\": \"{{ $json.message }}\"\n  }\n}",
-        "options": {}
-      },
-      "id": "send-whatsapp-normal",
-      "name": "Send WhatsApp Summary",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
-      "position": [1320, 420],
-      "disabled": true
-    },
-    {
-      "parameters": {},
-      "id": "webhook-trigger",
-      "name": "Manual Trigger",
-      "type": "n8n-nodes-base.manualTrigger",
-      "typeVersion": 1,
-      "position": [220, 500]
+      "typeVersion": 4.1,
+      "position": [500, 400]
     }
   ],
   "connections": {
-    "Daily 7AM Trigger": {
+    "Webhook Trigger": {
       "main": [
         [
           {
-            "node": "Fetch Food Cost Report",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Fetch Food Cost Report": {
-      "main": [
-        [
-          {
-            "node": "Process Report Data",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Process Report Data": {
-      "main": [
-        [
-          {
-            "node": "Has Spike Alert?",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Has Spike Alert?": {
-      "main": [
-        [
-          {
-            "node": "Format Alert Message",
-            "type": "main",
-            "index": 0
-          }
-        ],
-        [
-          {
-            "node": "Format Normal Summary",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Format Alert Message": {
-      "main": [
-        [
-          {
-            "node": "Send WhatsApp Alert",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Format Normal Summary": {
-      "main": [
-        [
-          {
-            "node": "Send WhatsApp Summary",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Manual Trigger": {
-      "main": [
-        [
-          {
-            "node": "Fetch Food Cost Report",
+            "node": "textmebot-send",
             "type": "main",
             "index": 0
           }
@@ -264,24 +60,12 @@
       ]
     }
   },
-  "pinData": {},
+  "active": false,
   "settings": {
     "executionOrder": "v1"
   },
-  "staticData": null,
-  "tags": [
-    {
-      "name": "food-cost",
-      "createdAt": "2026-04-25T00:00:00.000Z",
-      "updatedAt": "2026-04-25T00:00:00.000Z"
-    },
-    {
-      "name": "restaurant",
-      "createdAt": "2026-04-25T00:00:00.000Z",
-      "updatedAt": "2026-04-25T00:00:00.000Z"
-    }
-  ],
-  "triggerCount": 1,
-  "updatedAt": "2026-04-25T00:00:00.000Z",
-  "versionId": "1"
+  "id": "11",
+  "meta": {
+    "instanceId": "local"
+  }
 }

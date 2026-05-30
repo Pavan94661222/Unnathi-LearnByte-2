@@ -391,8 +391,30 @@ app.post('/api/report/generate', async (req, res) => {
 
     const reports = readJSON('reports.json') || [];
     reports.unshift(report);
-    if (reports.length > 30) reports.length = 30;
-    writeJSON('reports.json', reports);
+    writeJSON('reports.json', reports.slice(0, 50));
+
+    // ─── n8n / WhatsApp Automation Integration ───
+    const n8nUrl = process.env.N8N_WEBHOOK_URL;
+    if (n8nUrl) {
+      console.log('📡 Forwarding report to n8n for WhatsApp automation...');
+      // We send the formatted AI analysis and core report data
+      const automationPayload = {
+        recipient: process.env.WHATSAPP_PHONE,
+        apikey: process.env.TEXTMEBOT_API_KEY,
+        message: aiAnalysis, // The full AI analysis formatted for WhatsApp
+        data: {
+          date: report.date,
+          overall_percent: foodCostData.overall.food_cost_percent,
+          has_alerts: foodCostData.has_alerts
+        }
+      };
+
+      fetch(n8nUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(automationPayload)
+      }).catch(err => console.error('⚠️ n8n automation failed:', err.message));
+    }
 
     res.json({ success: true, report });
   } catch (error) {
