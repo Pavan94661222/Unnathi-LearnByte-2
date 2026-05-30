@@ -1,5 +1,977 @@
 [
   {
+    "id": "c6f43615-e0d7-41a3-97bc-3d845a4afc46",
+    "generated_at": "2026-05-22T05:21:59.613Z",
+    "date": "2026-05-21",
+    "food_cost": {
+      "date": "2026-05-21",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-21\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "62bb0609-a47c-4adc-8bfc-bf75d2f7bfea",
+    "generated_at": "2026-05-22T05:21:51.074Z",
+    "date": "2026-05-21",
+    "food_cost": {
+      "date": "2026-05-21",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-21\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "8efe0ac5-c81b-4c4f-be60-848a3ba19cf0",
+    "generated_at": "2026-05-21T15:48:08.468Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "66d7189b-03ea-46cb-8307-c59301b6cb62",
+    "generated_at": "2026-05-21T15:46:37.030Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "113e25e1-3524-40b4-a578-9816ae7c2636",
+    "generated_at": "2026-05-21T11:54:56.760Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "131f8a40-aad4-4186-bc6d-0b6230e264ed",
+    "generated_at": "2026-05-21T11:39:13.243Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "27ef99c5-030c-42f9-ab4f-8c28f9fbe291",
+    "generated_at": "2026-05-21T11:39:03.164Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "0dbc1c4c-54e6-4228-a100-1ec6c1189deb",
+    "generated_at": "2026-05-21T11:13:34.415Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
+    "id": "2c08a550-bc97-4609-a1b6-d8a3590209d4",
+    "generated_at": "2026-05-21T11:13:12.131Z",
+    "date": "2026-05-20",
+    "food_cost": {
+      "date": "2026-05-20",
+      "overall": {
+        "total_cost": 31907,
+        "total_revenue": 100210,
+        "food_cost_percent": 31.8,
+        "target": 35,
+        "variance": -3.2,
+        "is_spiked": false
+      },
+      "categories": {
+        "veg": {
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        },
+        "non_veg": {
+          "cost": 14514,
+          "revenue": 46340,
+          "food_cost_percent": 31.3,
+          "target": 40,
+          "variance": -8.7,
+          "is_spiked": false
+        },
+        "beverages": {
+          "cost": 2748,
+          "revenue": 12050,
+          "food_cost_percent": 22.8,
+          "target": 25,
+          "variance": -2.2,
+          "is_spiked": false
+        }
+      },
+      "spike_categories": [
+        {
+          "category": "veg",
+          "cost": 14645,
+          "revenue": 41820,
+          "food_cost_percent": 35,
+          "target": 30,
+          "variance": 5,
+          "is_spiked": true
+        }
+      ],
+      "yield_issues": [
+        {
+          "ingredient": "Chicken",
+          "actual_yield": 68,
+          "expected_yield": 75,
+          "impact": "7% lower yield"
+        },
+        {
+          "ingredient": "Mutton",
+          "actual_yield": 72,
+          "expected_yield": 75,
+          "impact": "3% lower yield"
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "actual_yield": 70,
+          "expected_yield": 75,
+          "impact": "5% lower yield"
+        }
+      ],
+      "top_wastage": [
+        {
+          "ingredient": "Chicken",
+          "category": "non_veg",
+          "quantity_wasted": 2.5,
+          "unit": "kg",
+          "cost_lost": 550,
+          "reason": "Low yield from supplier batch - excessive bones/fat",
+          "expected_yield": 75,
+          "actual_yield": 68
+        },
+        {
+          "ingredient": "Fish (Surmai)",
+          "category": "non_veg",
+          "quantity_wasted": 0.8,
+          "unit": "kg",
+          "cost_lost": 384,
+          "reason": "Trimming loss higher than expected",
+          "expected_yield": 75,
+          "actual_yield": 70
+        },
+        {
+          "ingredient": "Paneer",
+          "category": "veg",
+          "quantity_wasted": 0.5,
+          "unit": "kg",
+          "cost_lost": 170,
+          "reason": "Crumbled during cutting, poor texture batch",
+          "expected_yield": 98,
+          "actual_yield": 95
+        }
+      ],
+      "has_alerts": true
+    },
+    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-05-20\n\nOVERALL SUMMARY\nOverall food cost is 31.8% against a target of 35%. Food cost is within the acceptable range. Operations are running efficiently today. Total cost for the day was Rs.31907 against total revenue of Rs.100210, resulting in a variance of -3.2% from the target.\n\n📁 CATEGORY BREAKDOWN\n• Veg: 35% (Target: 30%) — Spiked by 5% above target. Review ingredient costs and portion sizes immediately.\n• Non-Veg: 31.3% (Target: 40%) — Within target. Continue monitoring daily.\n• Beverages: 22.8% (Target: 25%) — Within target. Continue monitoring daily.\n\n🚨 SPIKE ALERT\nVeg category is at 35%, which is 5% above the target of 30%. This spike is costing approximately Rs.2091 more than budgeted today. If not corrected, this could result in Rs.14637 in excess cost this week alone. Investigate purchasing prices, wastage, and portion control in this category immediately.\n\n🔍 ROOT CAUSE ANALYSIS\nChicken is yielding only 68% against the expected 75%. This 7% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nMutton is yielding only 72% against the expected 75%. This 3% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\nFish (Surmai) is yielding only 70% against the expected 75%. This 5% lower yield is directly increasing the cost per portion and inflating food cost percentage. Check the quality of incoming stock and retrain kitchen staff on prep techniques.\n\n🗑️ WASTAGE REPORT\nTotal wastage cost today is Rs.1104. Top wastage items:\n• Chicken: Rs.550 lost — Reason: Low yield from supplier batch - excessive bones/fat. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Fish (Surmai): Rs.384 lost — Reason: Trimming loss higher than expected. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n• Paneer: Rs.170 lost — Reason: Crumbled during cutting, poor texture batch. Adjust prep quantities tomorrow based on yesterday's consumption pattern.\n\n✅ ACTION ITEMS FOR TODAY\n1. Review purchase invoices for spiked categories and compare against standard purchase rates.\n2. Check kitchen portion scales and ensure all staff are using standard recipe measurements.\n3. Reduce tomorrow's indent for high-wastage items by 10-15% based on today's leftover stock.\n4. Brief the kitchen team on yield standards and conduct a spot check on prep methods.\n\n💰 POTENTIAL SAVINGS\nIf food cost is brought back to the 35% target, the daily saving would be approximately Rs.3207. Over a week this translates to Rs.22447, and over a month approximately Rs.89788. Focus on the spiked categories first for the fastest impact on profitability.\n",
+    "status": "alert"
+  },
+  {
     "id": "5f7989c0-e815-40da-b3f9-61491547a780",
     "generated_at": "2026-04-29T13:16:23.668Z",
     "date": "2026-04-28",
@@ -2265,114 +3237,6 @@
       "has_alerts": true
     },
     "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-04-24\n\n🔢 Overall: 31.8% (Target: 35%) ✅ \n\nOverall performance is healthy and below budget. However, the Veg category is leaking money, and poor-quality raw materials from suppliers are hurting your margins on meat and dairy.\n\n📁 Category Breakdown:\n• Veg: 35% (Target: 30%) 📈\n• Non-Veg: 31.3% (Target: 40%) ✅\n• Beverages: 22.8% (Target: 25%) ✅\n\n🚨 SPIKE ALERT:\nVeg category is 5% over target. Specifically, Paneer wastage and prep inefficiencies are driving costs up.\n\n🔍 ROOT CAUSE:\n1. **Supplier Quality:** Chicken batches had excessive fat/bones (yield dropped to 68%), and Paneer was too brittle to cut properly.\n2. **Prep Skill:** Fish trimming loss is higher than expected (5% below target yield), indicating poor cutting technique.\n\n✅ ACTION ITEMS:\n1. **Call the Meat Supplier:** Demand a credit note for the high bone/fat content in the 2.5kg chicken waste. Tell them future batches will be rejected if the yield is below 75%.\n2. **Inspect Paneer:** Check the current Paneer stock. If it's crumbling, stop using it for Tikkas (high wastage) and divert it to stuffed parathas or bhurji.\n3. **Butchery Supervision:** Monitor the kitchen team during Fish (Surmai) cleaning today to ensure they aren't over-trimming the expensive meat.\n\n💰 POTENTIAL SAVINGS: ₹21,700/week if resolved",
-    "status": "alert"
-  },
-  {
-    "id": "02762829-d878-456a-aa68-5aa51136c68e",
-    "generated_at": "2026-04-25T14:07:28.548Z",
-    "date": "2026-04-24",
-    "food_cost": {
-      "date": "2026-04-24",
-      "overall": {
-        "total_cost": 31907,
-        "total_revenue": 100210,
-        "food_cost_percent": 31.8,
-        "target": 35,
-        "variance": -3.2,
-        "is_spiked": false
-      },
-      "categories": {
-        "veg": {
-          "cost": 14645,
-          "revenue": 41820,
-          "food_cost_percent": 35,
-          "target": 30,
-          "variance": 5,
-          "is_spiked": true
-        },
-        "non_veg": {
-          "cost": 14514,
-          "revenue": 46340,
-          "food_cost_percent": 31.3,
-          "target": 40,
-          "variance": -8.7,
-          "is_spiked": false
-        },
-        "beverages": {
-          "cost": 2748,
-          "revenue": 12050,
-          "food_cost_percent": 22.8,
-          "target": 25,
-          "variance": -2.2,
-          "is_spiked": false
-        }
-      },
-      "spike_categories": [
-        {
-          "category": "veg",
-          "cost": 14645,
-          "revenue": 41820,
-          "food_cost_percent": 35,
-          "target": 30,
-          "variance": 5,
-          "is_spiked": true
-        }
-      ],
-      "yield_issues": [
-        {
-          "ingredient": "Chicken",
-          "actual_yield": 68,
-          "expected_yield": 75,
-          "impact": "7% lower yield"
-        },
-        {
-          "ingredient": "Mutton",
-          "actual_yield": 72,
-          "expected_yield": 75,
-          "impact": "3% lower yield"
-        },
-        {
-          "ingredient": "Fish (Surmai)",
-          "actual_yield": 70,
-          "expected_yield": 75,
-          "impact": "5% lower yield"
-        }
-      ],
-      "top_wastage": [
-        {
-          "ingredient": "Chicken",
-          "category": "non_veg",
-          "quantity_wasted": 2.5,
-          "unit": "kg",
-          "cost_lost": 550,
-          "reason": "Low yield from supplier batch - excessive bones/fat",
-          "expected_yield": 75,
-          "actual_yield": 68
-        },
-        {
-          "ingredient": "Fish (Surmai)",
-          "category": "non_veg",
-          "quantity_wasted": 0.8,
-          "unit": "kg",
-          "cost_lost": 384,
-          "reason": "Trimming loss higher than expected",
-          "expected_yield": 75,
-          "actual_yield": 70
-        },
-        {
-          "ingredient": "Paneer",
-          "category": "veg",
-          "quantity_wasted": 0.5,
-          "unit": "kg",
-          "cost_lost": 170,
-          "reason": "Crumbled during cutting, poor texture batch",
-          "expected_yield": 98,
-          "actual_yield": 95
-        }
-      ],
-      "has_alerts": true
-    },
-    "ai_analysis": "📊 DAILY FOOD COST REPORT — 2026-04-24\n\nOverall food cost is healthy at 31.8%, well within your 35% target. However, the Veg category has spiked significantly, and poor meat yields are hiding even better potential profits. 📈\n\n🔢 Overall: 31.8% (Target: 35%) ✅\n\n📁 Category Breakdown:\n• Veg: 35% (Target: 30%) 🚩\n• Non-Veg: 31.3% (Target: 40%) ✅\n• Beverages: 22.8% (Target: 25%) ✅\n\n🚨 SPIKE ALERT:\nVeg category is 5% over target. This is primarily driven by Paneer wastage and higher-than-expected prep losses.\n\n🔍 ROOT CAUSE:\nSupplier Quality Issues. Chicken arrived with excessive fat/bones (7% yield loss), and the Paneer batch was poor quality, causing it to crumble during cutting. Fish trimming losses are also higher than standard.\n\n✅ ACTION ITEMS:\n1. **Call the Meat/Poultry Supplier:** Demand a credit note or better sorting for the Chicken; we are paying for bone/fat weight that we can't serve.\n2. **Quality Check Paneer:** Inspect today’s Paneer delivery personally. If it’s brittle or lacks texture, reject the batch immediately.\n3. **Supervise Butchery:** Spend 15 minutes in the prep area today to watch the Fish (Surmai) cleaning. Ensure staff aren't being too aggressive with trimmings.\n\n💰 POTENTIAL SAVINGS: ~₹11,500/week if yields are normalized and Veg wastage is controlled.",
     "status": "alert"
   }
 ]

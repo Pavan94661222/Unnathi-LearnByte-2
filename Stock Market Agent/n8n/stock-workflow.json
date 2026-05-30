@@ -1,0 +1,111 @@
+{
+  "name": "Real-time Stock Market Updates",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": "interval",
+        "interval": 1,
+        "unit": "hours"
+      },
+      "name": "Every Hour (Market Time)",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [
+        100,
+        300
+      ],
+      "id": "cron-id"
+    },
+    {
+      "parameters": {
+        "url": "https://www.alphavantage.co/query?function=TOP_GAINERS_LOSERS&apikey=demo",
+        "method": "GET",
+        "options": {}
+      },
+      "name": "Fetch Market Data",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        300,
+        300
+      ],
+      "id": "fetch-data-id"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:3004/api/analyze-stocks",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json }}",
+        "options": {}
+      },
+      "name": "Analyze with Gemini",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        500,
+        300
+      ],
+      "id": "analyze-ai-id"
+    },
+    {
+      "parameters": {
+        "url": "=http://api.textmebot.com/send.php?recipient=919380365439&apikey=8dN8Eaco11N8&text={{ encodeURIComponent($json.data.whatsappMessage) }}&json=yes",
+        "method": "GET",
+        "options": {}
+      },
+      "name": "Send WhatsApp Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        750,
+        300
+      ],
+      "id": "send-wa-id"
+    }
+  ],
+  "connections": {
+    "Every Hour (Market Time)": {
+      "main": [
+        [
+          {
+            "node": "Fetch Market Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Market Data": {
+      "main": [
+        [
+          {
+            "node": "Analyze with Gemini",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze with Gemini": {
+      "main": [
+        [
+          {
+            "node": "Send WhatsApp Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "id": "8",
+  "meta": {
+    "instanceId": "local"
+  }
+}

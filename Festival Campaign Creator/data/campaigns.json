@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "ae6cf49a-d99f-44b2-967d-a89025f5e014",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "The Royal Diwali Milan - Celebrating togetherness, light, and rich traditional culinary heritage in a beautifully lit, festive dine-in setting that feels like home.",
+        "tagline": "Feast, Glow, and Gather: Celebrate the Festival of Lights with Us."
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Jugalbandi Platter",
+          "description": "An exclusive, limited-portion platter featuring saffron-infused paneer tikkas, melt-in-the-mouth hara bhara kebabs, and golden-baked tandoori florets. Perfect for family sharing. (Only 20 platters prepared daily)"
+        },
+        {
+          "itemName": "Subz-E-Diwan Grand Thali",
+          "description": "A curated royal feast showcasing slow-cooked Dal Makhani, Paneer Lababdar, fragrant Zafrani Pulao, and butter-brushed garlic naans, accompanied by house-made pickles and raita."
+        },
+        {
+          "itemName": "Royal Rabdi Ghevar with Gold Foil",
+          "description": "A classic Rajasthani honeycomb sweet topped with rich, saffron-infused condensed milk (rabdi), slivered pistachios, and finished with elegant 24k edible gold foil."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "day": "Day 1",
+          "theme": "The Reveal",
+          "postConcept": "A cinematic video showing the restaurant being decorated with brass diyas, fresh marigold flowers, and warm fairy lights. Capturing the inviting festive ambiance.",
+          "caption": "The lights are lit, the tables are set, and the kitchen is fragrant with festive spices. 🪔 This Diwali, bring your family home to a royal dining experience. Reserve your table now and witness the magic of 'The Royal Diwali Milan'. #DiwaliAtSpiceGarden #FestiveDining #DineIn"
+        },
+        {
+          "day": "Day 2",
+          "theme": "Exclusive Menu Launch",
+          "postConcept": "A high-resolution carousel post displaying the 'Shahi Jugalbandi Platter' and the 'Subz-E-Diwan Grand Thali' with steam rising from the dishes.",
+          "caption": "Crafted with love, served with tradition. Presenting our exclusive Diwali Specials! 🍲 Because great food tastes best when shared with family. Note: To maintain authentic taste and quality, our kitchen is preparing only 20 special platters per day! Book your slot before they run out. #DiwaliSpecials #LimitedEdition #IndianFood"
+        },
+        {
+          "day": "Day 3",
+          "theme": "Interactive Story - Engagement",
+          "postConcept": "An Instagram poll/story asking followers: 'What is your absolute favorite Diwali sweet?' with options 'Gulab Jamun' vs 'Kaju Katli'.",
+          "caption": "Tell us your favorite festive sweet! 10 lucky voters who book a table for 4+ people today will get a complimentary dessert platter on us! 🎁 DM us to book."
+        },
+        {
+          "day": "Day 4",
+          "theme": "The Exclusivity Push",
+          "postConcept": "A dramatic reel of the chef plating the Royal Rabdi Ghevar, highlighting the delicacy and precision of the dish.",
+          "caption": "Only 20 portions a day. Why? Because perfection takes time. Our Chef's signature Royal Rabdi Ghevar is made from scratch daily. Experience true festive indulgence. Tap the link in bio to secure your table tonight! ✨ #DessertPorn #Ghevar #DiwaliSweet"
+        },
+        {
+          "day": "Day 5",
+          "theme": "UGC & Family Focus",
+          "postConcept": "A collage or carousel of real families smiling, clinking glasses, and enjoying their meal under our festive lights.",
+          "caption": "Moments that shine brighter than any diya. Thank you to everyone who joined us yesterday for the Royal Diwali Milan. Create your own unforgettable memories with us tonight. 🪔 Limited tables available for dine-in! #FamilyTime #DineInExperience #HappyGuests"
+        },
+        {
+          "day": "Day 6",
+          "theme": "Group Booking & Gift Offer",
+          "postConcept": "A graphic highlighting our special dine-in offer: Book a table of 6 or more and get a custom Diwali dry-fruit chocolate box.",
+          "caption": "The bigger the gathering, the sweeter the celebration! 🥳 Bring the whole clan over. Book a table for 6 or more guests and receive a complimentary artisanal chocolate gift box on behalf of our family to yours. *Offer valid till stocks last! #FestiveGifting #DiwaliFeast #GroupDining"
+        },
+        {
+          "day": "Day 7",
+          "theme": "Last Minute Urgency",
+          "postConcept": "A high-energy countdown story and post showing an almost fully booked seating chart.",
+          "caption": "Final call for the ultimate Diwali Feast! 🚨 Tonight is your last chance to experience our Royal Diwali Milan menu. Only 7 premium tables left for tonight's dinner service. Call us directly at [Phone] to reserve yours instantly! #LastChance #DiwaliNight #FestiveFeast"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "messageNumber": "Message 1 (Teaser & Invite - 4 Days Before)",
+          "template": "Hello [Customer_Name]! 🪔\n\nThis Diwali, escape the kitchen chores and step into a world of royal flavors. We are hosting the 'Royal Diwali Milan' dine-in feast from [Dates] at [Restaurant_Name]!\n\nExperience our beautifully lit festive ambiance and enjoy our signature *Subz-E-Diwan Grand Thali*.\n\n⚠️ To guarantee absolute freshness, our chef is preparing only *20 special platters per day*. \n\nReserve your family table today: [Link] or reply 'BOOK' to this message!"
+        },
+        {
+          "messageNumber": "Message 2 (Exclusive Offer - 1 Day Before)",
+          "template": "Hi [Customer_Name], make this Diwali extra sweet! 🍬\n\nGather your family for dinner at [Restaurant_Name] tomorrow. Book a table for 4 or more guests and get a *Complimentary Premium Dessert Platter* worth ₹350 (absolutely free within our festive budget!).\n\nOnly a few dine-in slots left for the 20 daily specials. \n\nClick here to claim your offer and book your table: [Link] \n*T&C Apply."
+        },
+        {
+          "messageNumber": "Message 3 (Urgency Reminder - Festive Weekend)",
+          "template": "Happy Diwali, [Customer_Name]! ✨\n\nLooking for the perfect spot for your family dinner tonight? The lanterns are glowing and the tandoor is hot! \n\nWe have just *4 premium family tables remaining* for tonight's dinner service. Don't miss out on our limited 20-portion daily specials. \n\nCall us directly at [Phone_Number] to lock in your table instantly. Let's make this Diwali memorable! 🪔"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Corporate Dining & Celebrations at [Restaurant Name]\n\nDear HR Partner / Administration Manager,\n\nAs the festival of lights approaches, it is time to reward your hardworking teams and foster bonding over the universal language of great food.\n\n[Restaurant Name] is delighted to present our exclusive corporate dine-in packages for 'The Royal Diwali Milan' celebration. We specialize in curating warm, festive, and premium dining experiences that reflect your company's appreciation for its employees.\n\nOur Festive Corporate Highlights Include:\n- Customized 3-Course Royal Indian Menus (Veg & Non-Veg options).\n- Elegant, pre-decorated VIP dining spaces perfect for team photos.\n- Dedicated service staff to ensure a seamless and premium experience.\n- Special group pricing for team sizes of 15 to 50 guests.\n\nSince we source our fresh ingredients daily and maintain a strict quality cap of 20 premium specials per session, we highly recommend booking your corporate slot at least 3 days in advance.\n\nLet us handle the hospitality while you and your team create lasting festive memories. Please find our curated menu options attached. Reach out to us at [Phone Number] or reply to this email to receive a customized quote for your team.\n\nWishing you and your organization a prosperous and joyous Diwali!\n\nWarm regards,\n\n[Your Name]\nMarketing & Banquet Director\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Share the sweetness. Royal Thali — 8 items, 1 premium dessert. ₹699/person. Available Nov 10–Nov 15. Book a table for 6+ and get a complimentary box of artisanal chocolates (Budget limit applies). 🪔 [Book: link] Only 20 exclusive Thalis prepared per day!"
+    },
+    "timestamp": "2026-05-21T11:46:49.947Z"
+  },
+  {
+    "id": "27d0e1de-df86-40ca-a831-2fe68cbaf9f0",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Shahi Diwali Milan (The Royal Festive Homecoming) - Celebrating the warmth of family reunions, glowing diyas, and rich culinary heritage with an exclusive, limited-seat sensory dining experience.",
+        "tagline": "Light up your bonds over a Royal Feast. 🪔"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "The Grand Diwali Milan Thali",
+          "description": "An opulent assortment of 9 festive delicacies, featuring slow-cooked Shahi Paneer, Banarasi Dum Aloo, Zafrani Pulao, and handmade clay-oven breads. Gilded with edible silver foil. (Strictly limited to 20 thalis per day).",
+          "price": "₹749 per person"
+        },
+        {
+          "itemName": "Shahi Jugalbandi Kebab Platter",
+          "description": "A festive duet of beetroot-peanut tikkis and cardamom-infused tandoori broccoli, served with a tangy mint-coriander chutney.",
+          "price": "₹425"
+        },
+        {
+          "itemName": "Kesar Pista Shahi Tukda with Gold Dust",
+          "description": "Double-fried crisp bread soaked in cardamom-flavored rabri, garnished with saffron, premium pistachios, and a touch of edible gold dust.",
+          "price": "₹285"
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "day": "Day 1",
+          "phase": "Teaser & Launch",
+          "postConcept": "A cinematic reel showing the lighting of brass diyas at the restaurant entrance, transitioning to a steaming, rich curry.",
+          "caption": "The festival of lights is about warmth, laughter, and unforgettable flavors. This Diwali, we are bringing you an exclusive dining experience: Shahi Diwali Milan. Pre-bookings open tomorrow. 🪔✨ #DiwaliAtSpiceGarden #FestiveFeast #DineInExclusive",
+          "hashtags": [
+            "#Diwali2024",
+            "#IndianFestivals",
+            "#FineDining"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "phase": "Menu Reveal & Scarcity",
+          "postConcept": "High-definition carousel post showcasing 'The Grand Diwali Milan Thali' in all its royal glory.",
+          "caption": "9 authentic delicacies. One royal experience. Our Grand Diwali Milan Thali is crafted fresh daily by our master chefs. To maintain absolute perfection, we are preparing only 20 Thalis per day. Secure your table now. Link in bio! 👑🍛",
+          "hashtags": [
+            "#RoyalThali",
+            "#LimitedEditionMenu",
+            "#FestiveDining"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "phase": "Ambiance & Sensory Appeal",
+          "postConcept": "A video tour of the restaurant's festive transformation: beautiful flower rangolis, fairy lights, and live traditional sitar music setup.",
+          "caption": "Step into a world of festive warmth. Beyond the royal flavors, we've curated a serene, luminous ambiance with live instrumental music to make your family dinners truly special. Book a table for 4+ and receive a complimentary festive treat. ✨🎶",
+          "hashtags": [
+            "#FestiveVibes",
+            "#FamilyDinner",
+            "#DiwaliAmbiance"
+          ]
+        },
+        {
+          "day": "Day 4",
+          "phase": "Chef Spotlight & Authenticity",
+          "postConcept": "A behind-the-scenes video of the Head Chef meticulously garnishing the Shahi Tukda with edible gold dust.",
+          "caption": "Craftsmanship in every bite. Our Head Chef is adding the finishing touch of pure saffron and gold dust to our signature Shahi Tukda. Experience the taste of royalty this festive season. Only at Spice Garden. 🍮💛",
+          "hashtags": [
+            "#ChefSpecial",
+            "#ShahiTukda",
+            "#DessertLovers"
+          ]
+        },
+        {
+          "day": "Day 5",
+          "phase": "Interactive & Budget Giveaway",
+          "postConcept": "A vibrant graphic post: 'Tell us your favorite Diwali memory and win!'",
+          "caption": "Diwali is all about the memories we share. Share your warmest festive memory in the comments below! 3 lucky families will win a complimentary 'Kesar Pista Shahi Tukda Platter' during their dine-in visit! 🎁✨ (Valid for tables booked between Oct 28 - Nov 3).",
+          "hashtags": [
+            "#DiwaliGiveaway",
+            "#FestiveMemories",
+            "#DineWithUs"
+          ]
+        },
+        {
+          "day": "Day 6",
+          "phase": "Urgency & FOMO",
+          "postConcept": "An elegant graphic showing a countdown timer: 'Only 5 slots left for Diwali Eve!'",
+          "caption": "Don't miss out on the ultimate festive feast. Our kitchen is limited to preparing just 20 Shahi Thalis daily, and slots for Diwali Eve are filling up fast! Gather your loved ones and reserve your royal table today. 🏃‍♂️💨",
+          "hashtags": [
+            "#LastCall",
+            "#BookNow",
+            "#DiwaliFeast"
+          ]
+        },
+        {
+          "day": "Day 7",
+          "phase": "Celebration & Live Action",
+          "postConcept": "Live stories and a collage post of happy families dining under the warm glow of the restaurant's festive lights.",
+          "caption": "Happy Diwali from our family to yours! 🪔 Seeing your faces light up over our Shahi Feast is the greatest gift. A few tables are still available for tonight's late seating. Walk in or call us directly to book your spot!",
+          "hashtags": [
+            "#HappyDiwali",
+            "#FestivalOfLights",
+            "#CelebratingTogether"
+          ]
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "messageNumber": 1,
+          "trigger": "Sent 5 days before Diwali (Warm Invitation & Pre-booking)",
+          "messageText": "Hello [Name]! ✨ This Diwali, skip the kitchen stress and step into a world of festive royalty. Spice Garden invites you to our 'Shahi Diwali Milan' dine-in experience. Indulge in our limited-edition Grand Thali, curated live sitar music, and gorgeous festive decor. 🪔 Book a table of 4+ today and get a complimentary box of our Chef's hand-crafted Mithai! Limited to 20 special slots per day. Reserve your table here: [Link] or reply 'RESERVE' to this message!"
+        },
+        {
+          "messageNumber": 2,
+          "trigger": "Sent 2 days before Diwali (Scarcity & Exclusive Offer)",
+          "messageText": "Urgent Festive Update, [Name]! 🚨 Our kitchen limits the 'Grand Diwali Milan Thali' to just 20 portions daily to guarantee premium, fresh quality. We have only 6 tables remaining for Diwali Eve (Oct 31st) and Diwali Day (Nov 1st). Treat your family to a royal feast they deserve. Click here to secure your dining slot instantly: [Link] 🌟 Special: Mention code FESTIVE400 when booking to redeem your exclusive table upgrade!"
+        },
+        {
+          "messageNumber": 3,
+          "trigger": "Sent on Diwali Morning (Last-minute Walk-in/Dinner Push)",
+          "messageText": "Happy Diwali to you and your loved ones from Spice Garden! 🪔✨ May your day be as sweet as our Gold-dusted Shahi Tukda. Left your dinner plans to the last minute? Don't worry, we've saved 3 exclusive tables for our valued patrons tonight. Enjoy a warm, candle-lit royal dinner without the hassle. Call us directly at [Phone Number] to claim the final tables. Let's make this Diwali unforgettable! 🍽️❤️"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Festive Dining & Team Celebration Packages at Spice Garden\n\nDear [HR Manager/Operations Lead Name],\n\nWith the festive season of Diwali upon us, it is the perfect time to celebrate the hard work, dedication, and victories of your team. This year, move away from standard sweet boxes and gift your team an unforgettable experience of togetherness.\n\nSpice Garden cordially invites [Company Name] to celebrate your annual festive lunch or dinner with our exclusive 'Shahi Diwali Milan' dining package. \n\nWe have curated a premium, celebratory dine-in experience designed specifically for corporate teams:\n- A royal multi-course feast featuring our signature limited-edition Grand Diwali Thali.\n- Elegantly decorated private dining areas with warm, traditional festive aesthetics.\n- Customized corporate menus starting at just ₹699 per person.\n\nExclusive Corporate Benefit: For group bookings of 15+ guests, we are offering a complimentary artisanal dessert platter for the entire table and a 10% early-bird savings on the total bill (valid for bookings confirmed before [Date]).\n\nGiven our commitment to premium ingredient sourcing and our limited kitchen capacity of 20 festive specials daily, we recommend reserving your slots at the earliest.\n\nPlease find our attached festive menu booklet. To customize your team's celebration or to block your dates, feel free to reply directly to this email or call our Events Coordinator at [Phone Number].\n\nWishing you and your organization a prosperous and luminous Diwali!\n\nWarm regards,\n\n[Your Name]  \nRestaurant Manager, Spice Garden  \n[Contact Details / Website Link]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Light up your bonds over a Royal Feast. 🪔 The Grand Diwali Milan Thali — 9 royal dishes. ₹749/person. Available Oct 28–Nov 3. Book a table of 4+ and get a complimentary Box of Artisanal Mithai worth ₹400. [Book: link] Strictly limited to 20 thalis per day to ensure premium quality."
+    },
+    "timestamp": "2026-05-21T11:48:59.380Z"
+  },
+  {
+    "id": "849d8510-38b6-4fc3-9b32-5e252a0929ff",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Royal Diwali Milan",
+        "tagline": "Feast, Festivities, and Flavour: Brighten Your Diwali with Royal Traditions!"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Jugalbandi Kebab Platter",
+          "description": "An exquisite assortment of saffron-infused paneer tikka, melt-in-the-mouth dahi ke sholey, and charcoal-grilled tandoori broccoli. Prepared fresh, only 20 platters available daily."
+        },
+        {
+          "itemName": "Anarkali Dum Biryani",
+          "description": "Slow-cooked fragrant basmati rice layered with seasonal vegetables, aromatic spices, and fresh pomegranate pearls, sealed in a clay pot."
+        },
+        {
+          "itemName": "Swarna Varq Shahi Tukda",
+          "description": "A rich, classic bread pudding soaked in saffron-infused rabdi, topped with gold leaf, silvered almonds, and pistachios."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Reveal",
+          "caption": "🪔 This Diwali, step into a world of royal culinary heritage! Presenting our exclusive 'Royal Diwali Milan' Dine-In Menu. Crafted with love, tradition, and a touch of gold. ✨ Limited to just 20 special platters a day to ensure absolute perfection. Reserve your table now! Link in bio. 🍽️ #DiwaliFeast #RoyalDiwali"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "🔥 Behind every perfect Dum Biryani is hours of slow-cooking, precise hand-ground spices, and our chefs' dedication. Watch how we seal the flavours of our Anarkali Dum Biryani for your perfect family dinner. 🍲 Book your festive table today! #DiwaliAtSpiceHorizon #ChefSpecial #DineIn"
+        },
+        {
+          "theme": "The Golden Dessert",
+          "caption": "Sweeten your celebrations! 💛 Our Swarna Varq Shahi Tukda is not just a dessert; it's a sweet blessing of prosperity for you and your family. Indulge in royal flavors this festive season. ✨ Book for a family of 4+ and get a sweet surprise on us! #ShahiTukda #DiwaliSweets #DineInDelight"
+        },
+        {
+          "theme": "Exclusivity Reminder",
+          "caption": "Quality over quantity is our festive motto. 🌟 Our kitchen is crafting only 20 exclusive Shahi Kebab Platters each day to maintain unmatched royal quality. Don't miss out on this limited-edition culinary journey. Tap the link in our bio to book your slot! 🪔 #LimitedEdition #ExclusiveDining #FestiveMenu"
+        },
+        {
+          "theme": "Family Togetherness",
+          "caption": "Diwali is best celebrated with the ones who light up your life. 💕 Gather your family, dress in your finest ethnics, and let us serve you a feast fit for royalty. Capture beautiful memories at our specially decorated Diwali photo-booth! 📸 #FamilyTime #DiwaliDinner #FestiveVibes"
+        },
+        {
+          "theme": "Special Festive Offer",
+          "caption": "🪔 A gesture of love from our family to yours! Book a table for 4 or more guests and receive a complimentary artisanal sweet box worth ₹200 to take home! Let the sweetness of Diwali linger. ✨ (Valid for the first 20 bookings!). #DiwaliGift #FestiveOffer #DineInSpecial"
+        },
+        {
+          "theme": "Last Minute Rush",
+          "caption": "The lights are bright, the tables are set, and the kitchen is buzzing! 🪔 Only a few tables left for our Royal Diwali Milan dine-in experience tonight. Bring your loved ones for a night of laughter, light, and exquisite flavors. 🥘 Call us to book instantly! #DiwaliCelebrations #FestiveFeast #DineInTonight"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Warm Diwali Greetings from [Restaurant Name]! ✨\n\nThis festive season, treat your family to a royal dining experience. We are launching our exclusive 'Royal Diwali Milan' menu starting this week!\n\nTo maintain exquisite taste and quality, our kitchen is preparing only 20 signature platters daily. \n\n👉 Reserve your family table in advance and secure your exclusive feast: [Booking Link]\n\nLet's make this Diwali delicious! 🥘"
+        },
+        {
+          "template": "Celebrate Togetherness this Diwali! 🪔✨\n\nPlanning a family dinner for Diwali? Skip the kitchen hassle and let us pamper you like royalty at [Restaurant Name]!\n\n🎉 SPECIAL DINE-IN OFFER:\nBook a table for 4 or more guests and get a complimentary artisanal sweet box worth ₹200 to take the sweetness home! 🎁\n\nSlots are filling fast, and we host only limited tables per evening to ensure safety and comfort.\n\n👉 Book Your Table Now: [Booking Link]"
+        },
+        {
+          "template": "🚨 Only 8 Tables Left for Tonight's Diwali Feast! 🪔\n\nOur kitchen has just 8 portions of the signature 'Shahi Jugalbandi Kebab Platter' left for tonight. \n\nGather your loved ones and dress up for a memorable festive dinner with stunning ambient decor, warm hospitality, and royal flavors. 📸✨\n\n📞 Call us directly at [Phone Number] to claim your table instantly!"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Host a Memorable Festive Feast for Your Team This Diwali!\n\nDear Team Lead / HR Manager,\n\nAs the festival of lights approaches, it is time to celebrate the hard work, dedication, and victories of your team. This Diwali, step away from the office desks and step into a world of exquisite festive culinary delights.\n\n[Restaurant Name] cordially invites your team to celebrate together with our specially curated 'Royal Diwali Milan' Dine-In Feast. \n\nTo make your corporate team celebrations truly memorable, we have designed an exclusive corporate dine-in package:\n- A lavish 4-course festive menu featuring our limited-edition signature kebabs and traditional desserts.\n- A complimentary festive welcome drink for every team member.\n- A customized gifting option (Artisanal Sweet Boxes) for bookings above 15 guests.\n\nTo maintain the highest standards of culinary preparation, our kitchen crafts only 20 exclusive festive specials daily. Therefore, we highly recommend reserving your team's table in advance to secure your preferred date.\n\nLet us host a glittering, stress-free, and delicious celebration for your team.\n\nFor custom menu selections and reservations, please reach out to us directly at [Phone Number] or reply to this email.\n\nWishing you and your organization a prosperous and joyous Diwali!\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager\n[Restaurant Name]\n[Contact Details]",
+      "exampleOutput": "Diwali Milan at Spice Horizon: Feast, Festivities, and Flavour. Royal Kebab Jugalbandi & Shahi Tukda. ₹799/person. Available Nov 10–Nov 16. Book a table of 4+ and get a complimentary artisanal sweet box worth ₹200. 🪔 [Book: link] Only 20 exclusive platters available daily."
+    },
+    "timestamp": "2026-05-21T11:59:21.256Z"
+  },
+  {
+    "id": "ebe82a18-5231-4b4e-9bc6-d8cd4ba9e9f6",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Shubh Deepavali Bhojan",
+        "tagline": "Light up your hearts, feast with your loved ones!"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Royal Diwali Shahi Thali",
+          "description": "An exclusive festive platter featuring 3 premium mains, organic saffron pulao, artisanal breads, and 2 signature desserts. Limited to 20 plates per day."
+        },
+        {
+          "itemName": "Kesar Pista Phirni Shooters",
+          "description": "Slow-cooked creamy rice pudding infused with Kashmiri saffron and crushed pistachios, served in traditional clay cups."
+        },
+        {
+          "itemName": "Kurkuri Bhindi & Paneer Tikka Sliders",
+          "description": "A festive fusion of crispy spiced okra and melt-in-the-mouth tandoori paneer, layered in toasted brioche buns with mint mayo."
+        },
+        {
+          "itemName": "Anjeer & Date Halwa Tart",
+          "description": "A rich, sugar-free traditional halwa made of figs and dates, baked inside a buttery, flaky pastry shell."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Countdown to Light",
+          "caption": "The festival of lights is almost here! 🪔 Something grand is baking in our kitchen. Can you guess what? Stay tuned! #DiwaliIsComing #FestiveVibes #DineInSpecials"
+        },
+        {
+          "theme": "Menu Reveal: Royal Shahi Thali",
+          "caption": "Introducing our exclusive Royal Diwali Shahi Thali! ✨ Exquisite traditional flavors crafted to perfection. Note: To maintain absolute freshness, we are preparing only 20 Thalis per day! Reserve your spot now. 🍽️ #RoyalDiwali #Feast #LimitedEdition"
+        },
+        {
+          "theme": "Sweetness in the Making",
+          "caption": "Behind the scenes: Preparing our signature Kesar Pista Phirni. 🥣 Sweet, aromatic, and pure bliss. Book your table to experience it fresh! #DiwaliSweets #ChefSpecial #DineIn"
+        },
+        {
+          "theme": "Dine with Family Offer",
+          "caption": "Diwali is best celebrated together. Bring your family (group of 4+) and get a complimentary premium dessert platter on us! 🪔✨ Reserve your table today. #FamilyDinner #DiwaliCelebration #FestiveOffer"
+        },
+        {
+          "theme": "The 20-Thali Limit Urgency",
+          "caption": "Exclusivity at its best! Our special Diwali Thali has only 20 slots per day to ensure royal quality. Have you booked yours yet? 📞 DM us to secure your table! #ExclusiveDining #LimitedEdition #DiwaliFeast"
+        },
+        {
+          "theme": "Happy Diwali!",
+          "caption": "Happy Diwali from our family to yours! 🪔 May your year be as bright as a diya and as sweet as our Phirni. We are open for dine-in tonight! #HappyDiwali #FestiveFeast #Celebration"
+        },
+        {
+          "theme": "The Final Spark",
+          "caption": "Don't let the festive flavor fade away! Today is the last day to catch our Royal Diwali Thali. 🌟 Call us now to grab one of the final 20 plates! #LastChance #DiwaliFeast #DineIn"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Celebrate Diwali like Royalty!\n\nThis festive season, we are launching our exclusive 'Royal Diwali Shahi Thali'—crafted carefully by our Head Chef. \n\nDue to intense prep times, we are serving ONLY 20 Thalis per day. Book your family table today and secure your grand feast!\n\nClick here to reserve: [Link] \n📞 Call: [Phone]"
+        },
+        {
+          "template": "✨ Sparkle, Celebrate & Dine!\n\nGather your loved ones for a memorable Diwali dinner. Book a table of 5 or more and get a complimentary premium Mithai Box worth ₹500 on us! (Limited to the first 8 bookings today to fit our festive budget).\n\nHurry, only limited dine-in slots left. Reserve your table now: [Link] 🪔"
+        },
+        {
+          "template": "🪔 Happy Diwali!\n\nLet us handle the cooking while you create memories. Our cozy dine-in space is beautifully lit up for your festive family dinner.\n\nExperience our limited-edition Diwali menu tonight. Very few tables left!\n\nCall [Phone] to book instantly. 🌟"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Corporate Dining & Gifting Packages at [Restaurant Name]\n\nDear [HR Manager / Team Lead Name],\n\nWith the festive season of Diwali around the corner, it is the perfect time to appreciate your team's hard work and foster stronger bonds. \n\n[Restaurant Name] is pleased to invite your team for an exclusive dine-in experience with our custom-curated \"Shubh Deepavali Bhojan\" festive campaign. \n\nWhat We Offer:\n- Bespoke Group Dining Menus featuring our limited-edition Royal Diwali Shahi Thali (Max 20 plates daily, priority booking for corporate partners).\n- Premium table setups with traditional festive decor.\n- A complimentary round of artisanal mocktails/desserts for corporate groups of 10 or more.\n\nWe would love to host your corporate lunch or dinner. Please let us know your preferred dates, and we will customize a package that aligns perfectly with your budget.\n\nWarm regards,\n\n[Your Name]  \n[Your Title]  \n[Restaurant Name]  \n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Share the sweetness. Royal Diwali Thali — 7 dishes, 2 desserts. ₹699/person. Available Oct 28–Nov 3. Book a table for 5+ and get a complimentary premium Mithai box (Worth ₹500). 🪔 [Book: link] Only 20 Thali sets per day!"
+    },
+    "timestamp": "2026-05-21T12:00:26.193Z"
+  },
+  {
+    "id": "48a347a3-4d85-47fc-9294-ac2210827dd8",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Diwali Milan Feast",
+        "tagline": "Light Up Your Celebrations with Royal Flavors!"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Diwali Shubh Thali",
+          "description": "An exclusive 9-item festive platter featuring rich Kesar Paneer, slow-cooked Dal Makhani, Kashmiri Pulao, and handmade artisanal sweets. (Limited to 20 sets per day)"
+        },
+        {
+          "itemName": "Shahi Saffron Paneer Tikka",
+          "description": "Cubes of premium cottage cheese marinated in saffron, cardamom, and hung curd, charred to perfection in our clay oven."
+        },
+        {
+          "itemName": "Golden Kesar Phirni",
+          "description": "Traditional slow-cooked ground rice pudding infused with saffron, cardamom, and topped with pure silver leaf and roasted pistachios."
+        },
+        {
+          "itemName": "Royal Paan Shot",
+          "description": "A refreshing digestive beverage crafted with betel leaves, sweet gulkand, and fresh cream to conclude your festive meal."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Reveal",
+          "caption": "🪔 This Diwali, let your tastebuds celebrate! Introducing our exclusive 'Diwali Milan Feast' - a hand-crafted culinary journey. With our kitchen preparing only 20 special Thalis a day, this is an elite experience you don't want to miss. Book your table now! 🍽️✨ #DiwaliMilan #FestiveFeast #DineInRoyal"
+        },
+        {
+          "theme": "Menu Spotlight",
+          "caption": "Saffron, spice, and everything nice! 😍 Our Shahi Saffron Paneer Tikka is marinated to perfection to bring royal Mughlai flavors to your festive table. Come over with your family and experience the warmth of Diwali lights and great food. 🪔 Link in bio to reserve. #DiwaliFlavors #PaneerTikka #GourmetIndia"
+        },
+        {
+          "theme": "The Limited Edition Thali",
+          "caption": "9 authentic dishes, 1 royal plate. Our 'Diwali Shubh Thali' is the ultimate celebration of Indian heritage. Because we cook everything fresh, we are serving ONLY 20 Thalis per day. Secure yours before we run out! 🏃‍♂️💨 Swarn-themed dining awaits. #LimitedEdition #ThaliLove #DiwaliSpecial"
+        },
+        {
+          "theme": "Ambiance & Experience",
+          "caption": "Diyas, marigold, and the aroma of pure ghee. 🌸 We’ve transformed our dining hall into a royal courtyard just for you and your loved ones. Drop the cooking chores this festive season and let us pamper you. Book today! 🕯️✨ #FestiveAesthetics #DineInExperience #DiwaliVibes"
+        },
+        {
+          "theme": "The Sweet Touch",
+          "caption": "No Diwali is complete without the touch of sweetness! 🍨 Savor our Golden Kesar Phirni, slow-cooked for hours and adorned with real silver vark. It’s not just a dessert; it’s an emotion. 💛 Bring your family for a sweet ending to your celebrations. #KesarPhirni #SweetTooth #DiwaliSweets"
+        },
+        {
+          "theme": "Group Booking Offer",
+          "caption": "Gather the clan! 👨‍👩‍👧‍👦 Celebrate Diwali Milan with a group of 4 or more and get a complimentary artisanal Mithai Box (worth ₹200) on us! Limit: First 20 bookings only. Click the link to secure your table and claim your festive gift. 🎁✨ #DiwaliGifts #FamilyDinner #FestiveOffer"
+        },
+        {
+          "theme": "Happy Diwali!",
+          "caption": "Wishing you a sparkling, prosperous, and delicious Diwali! 🪔 We are open and ready to serve you the grandest feast of the season. Walk in with your family and let the celebrations begin! 🎆❤️ #HappyDiwali #Deepawali #FestiveDining"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "✨ Shubh Deepawali from [Restaurant Name]! ✨ This year, skip the kitchen stress and join us for a Royal 'Diwali Milan Feast'. Experience the warmth of hand-lit diyas and curated festive dishes. Limited tables available. Book yours now: [Link]"
+        },
+        {
+          "template": "👑 ONLY 20 THALIS PER DAY! Our exclusive 'Diwali Shubh Thali' is crafted with premium saffron, pure ghee, and traditional love. Because quality comes first, we only serve 20 portions daily. Secure your royal dining experience for tonight: [Link]"
+        },
+        {
+          "template": "🎁 Diwali Family Special! Gather your family (4+ guests) for our Diwali Milan Feast and receive a complimentary Artisanal Mithai Box worth ₹200 to take home! Offer valid for the first 20 bookings only. Reserve your table today: [Link] 🪔"
+        }
+      ],
+      "corporateOfferLetter": "Dear HR Partner/Team Lead,\n\nSubject: Exclusive Corporate Dining Packages for Diwali Milan Celebrations\n\nAs the festival of lights approaches, it’s the perfect time to express gratitude to your team and celebrate your shared successes. This Diwali, let [Restaurant Name] host your team’s festive lunch or dinner.\n\nWe are delighted to present our curated 'Diwali Milan Feast'—a premium dine-in culinary experience designed to bring teams together over royal Indian flavors. \n\nOur Corporate Exclusive Package includes:\n• Dedicated table seating adorned with festive marigold and traditional clay diyas.\n• A curated multi-course menu featuring our signature Diwali specials, including the limited-edition 'Diwali Shubh Thali' and 'Golden Kesar Phirni'.\n• Custom non-alcoholic welcome drinks for all attendees.\n• Special Group Perk: Book a table for 10 or more guests, and we will waive the service charge plus provide a complimentary artisanal sweet box for every team member to take home (valid up to our campaign budget limit).\n\nWith our kitchen maintaining a strict daily capacity of 20 premium thalis/specials to ensure unmatched quality, we highly recommend booking your slot in advance.\n\nTo customize your menu or reserve your team's table, please contact us directly at [Phone Number] or reply to this email. Let’s make this Diwali truly memorable for your hard-working team.\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager\n[Restaurant Name]\n[Contact Info]",
+      "exampleOutput": "Diwali Milan Feast at Spice Court: Light Up Your Celebrations. Special Diwali Shubh Thali — 9 royal dishes, 1 golden dessert. ₹799/person. Available Nov 10–16. Book a table for 4+ and get a complimentary artisanal Mithai Box (worth ₹200). 🪔 [Book: bit.ly/spice-diwali] Only 20 Thali sets available per day."
+    },
+    "timestamp": "2026-05-21T12:02:39.961Z"
+  },
+  {
+    "id": "a97b69bb-c209-4151-9e1e-e0d65349c042",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Royal Diwali Milan",
+        "tagline": "Light up your hearts, feast with your loved ones!"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Jugalbandi Kebab Platter",
+          "description": "An exquisite assortment of beetroot tikkis, saffron paneer tikka, and broccoli malai kebabs, served with mint-coriander yogurt."
+        },
+        {
+          "itemName": "The Maharaja Diwali Thali",
+          "description": "A curated grand feast featuring 3 rich gravies, artisanal breads, saffron rice, and a gold-wrapped dessert. Limited to 20 plates daily."
+        },
+        {
+          "itemName": "Kesar Pista Rabri Fondue",
+          "description": "Slow-reduced sweet milk infused with saffron and pistachios, served with warm, bite-sized gulab jamuns for dipping."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Reveal",
+          "caption": "✨ The festival of lights deserves a feast fit for royalty! Introducing our exclusive 'Royal Diwali Milan' Menu. Only 20 special thalis prepared daily to ensure absolute perfection. 🪔 Book your table now! [Link in Bio]"
+        },
+        {
+          "theme": "Exclusivity & FOMO",
+          "caption": "With a kitchen capacity of just 20 signature 'Maharaja Thalis' per day, every dish is crafted with utmost love and precision. 🍲 Treat your family to an elite dining experience. Reserve your seats today! #DiwaliFeast #DineIn"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "Pure saffron, rich ghee, and secret spices. 👑 Our chefs are busy prepping for the ultimate Diwali feast. Tag the friends you want to share this meal with! 👇 Reserve your table early to avoid disappointment."
+        },
+        {
+          "theme": "The Sweet Spot",
+          "caption": "No Diwali is complete without sweet indulgences! 😋 Dip into happiness with our Kesar Pista Rabri Fondue. Reserve a table for 4+ and enjoy a complimentary dessert on us! 🪔 [Link in Bio]"
+        },
+        {
+          "theme": "Family Togetherness",
+          "caption": "Reunite, laugh, and feast! This Diwali, skip the kitchen chores and let us serve you a royal experience. 🪔 Perfect ambiance, delicious food, and warm memories. Book your family table today. ✨"
+        },
+        {
+          "theme": "Urgency Alert",
+          "caption": "🚨 Only 5 tables left for Dhanteras and Diwali night! Our exclusive menu is filling up fast. Don't miss out on the most premium dine-in experience of the season. Tap the link to book! 🪔"
+        },
+        {
+          "theme": "Happy Diwali Wishes",
+          "caption": "Wishing you and your family a sparkling and prosperous Diwali! 🪔 We are open and serving our festive specials today. Walk in or book the final few tables for a memorable celebration! ✨"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Celebrate Diwali like Royalty! 🪔\n\nThis festive season, treat your family to our exclusive 'Royal Diwali Milan' dine-in menu. \n\n✨ Featuring: The Maharaja Diwali Thali & Kesar Pista Rabri Fondue.\n⚠️ Exclusive Alert: To maintain premium quality, we are preparing only 20 special thalis per day!\n🎁 Offer: Book a table of 4+ and get a complimentary dessert worth ₹200.\n\nReserve your table now before slots run out: [Insert Link]"
+        },
+        {
+          "template": "Skip the kitchen, double the celebration! 🪔\n\nBring your loved ones together for an unforgettable Diwali lunch or dinner. No cooking, no cleaning—just premium food and pure happiness.\n\n📅 Date: Oct 28 to Nov 3\n📍 Location: [Restaurant Name]\n🔥 Only 20 daily slots available to maintain exquisite quality. \n\n👉 Book your table today to secure your festive discount: [Insert Link]"
+        },
+        {
+          "template": "🚨 LAST CALL FOR DIWALI DINING! 🚨\n\nOur 'Royal Diwali Milan' slots are 85% booked! Don't miss out on tasting the most talked-about festive menu in town.\n\n👑 Experience the finest ingredients crafted into culinary gold.\n🎁 Use code FESTIVE200 to unlock ₹200 off your dine-in bill of ₹2000+.\n\n🪔 Only 6 tables remaining for tonight! Book yours now: [Insert Link]"
+        }
+      ],
+      "corporateOfferLetter": "Dear HR & Cultural Committee Lead,\n\nSubject: Exclusive Festive Dining Packages for Your Team’s Diwali Celebration\n\nAs the festival of lights approaches, it is time to appreciate and celebrate the hard work of your incredible team. This Diwali, elevate your corporate celebrations with an exclusive dine-in experience at [Restaurant Name].\n\nWe are delighted to introduce our premium corporate dining package, \"Royal Diwali Milan.\" Crafted specifically for festive group gatherings, our culinary team has prepared a curated menu featuring signature traditional items with a modern, gourmet twist.\n\nExclusive Corporate Offer:\n- Customized multi-course menus tailored to your team's preferences.\n- Complimentary welcoming mocktail and a premium festive dessert platter for all attendees.\n- Flat 10% group discount or a cash-back voucher of up to ₹4,000 for your company's next corporate event.\n\nTo maintain our standards of absolute culinary excellence, we limit our festive kitchen specials to only 20 premium portions daily. We highly recommend booking your corporate table at least 48 hours in advance to secure your preferred slot.\n\nLet us host a sparkling, hassle-free celebration for your team. To discuss menus, customization, and booking availability, please contact our Guest Relations Manager at [Phone Number] or reply directly to this email.\n\nWishing you and your organization a prosperous and joyous Diwali!\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Marketing Lead\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Light up your hearts, feast with your loved ones! The Maharaja Diwali Thali — 3 rich gravies, artisanal breads, saffron rice, and a gold-wrapped dessert. ₹799/person. Available Oct 28–Nov 3. Book a table for 4+ and get a complimentary dessert worth ₹200. 🪔 [Book: link] Only 20 Thali sets prepared daily."
+    },
+    "timestamp": "2026-05-21T12:05:33.024Z"
+  },
+  {
+    "id": "c2aedbf9-0c7b-40e7-aa79-20087c6193e0",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Diwali Milan: The Feast of Lights",
+        "tagline": "Savor the Glow of Togetherness this Diwali."
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Kesar Pista Shahi Tukda",
+          "description": "Rich, ghee-fried bread pudding soaked in saffron-infused rabri, topped with silver vark and crushed pistachios."
+        },
+        {
+          "itemName": "Paneer Dilkhush Tikka",
+          "description": "Premium cottage cheese blocks stuffed with spiced nuts and khoya, marinated in a royal yellow curd paste and finished in the tandoor."
+        },
+        {
+          "itemName": "Zafrani Murgh Biryani",
+          "description": "Fragrant long-grain basmati rice layered with tender, saffron-marinated chicken, slow-cooked on dum in a sealed clay pot."
+        },
+        {
+          "itemName": "Subz Dewani Handi",
+          "description": "A rich, festive medley of seasonal vegetables cooked in a creamy cashew and spinach gravy, seasoned with aromatic ground spices."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "Festive Teaser",
+          "caption": "The festival of lights is incomplete without a feast of flavors! ✨ Our kitchen is gearing up for 'Diwali Milan'—a limited-edition dine-in experience. Only 20 exclusive curated platters available daily starting this Friday! 🪔 Reserve your table now. #DiwaliMilan #FestiveFeast #DineInExclusives"
+        },
+        {
+          "theme": "Ambiance Reveal",
+          "caption": "Warm marigold, glowing diyas, and the aroma of fresh saffron in the air. 🌸 We have transformed our space to give you the ultimate festive dining experience with your family. Book your table today and celebrate in style! 🕯️ #DiwaliDecor #FestiveVibes #FamilyDining"
+        },
+        {
+          "theme": "Behind the Scenes / Chef's Special",
+          "caption": "Crafting royalty on a plate! 👑 Watch our Chef prepare the Paneer Dilkhush Tikka—stuffed with rich nuts and grilled to golden perfection. Since we prep fresh, we are serving only 20 portions a day. Don't miss out! 🍢 #TandoorTemptations #DiwaliSpecials #FoodieGram"
+        },
+        {
+          "theme": "The Sweet Spot",
+          "caption": "No Diwali celebration is complete without some 'Meetha'! 🍯 Indulge in our Kesar Pista Shahi Tukda—crisp, rich, and dripping with saffron goodness. Bring your loved ones and share the sweetness! 🪔 #DessertLovers #ShahiTukda #SweetCelebrations"
+        },
+        {
+          "theme": "Group Booking Offer",
+          "caption": "Gathering the extended family this Diwali? 👨‍👩‍👧‍👦 Let us do the cooking. Book a table for 6 or more and get a complimentary box of our Chef's Special Artisanal Mithai! 🎁 (Limited slots available). Link in bio to book! #FamilyFeast #DiwaliGathering #GroupDining"
+        },
+        {
+          "theme": "Urgency / Limited Seats",
+          "caption": "With only 20 special festive platters crafted daily, our tables are filling up fast! ⏳ Don't let the festive weekend pass without a royal treat. Tap the link in bio to secure your spot tonight! 🍽️✨ #LimitedEdition #DineInOnly #DiwaliFlavors"
+        },
+        {
+          "theme": "Happy Diwali Wishes",
+          "caption": "Wishing you and your family a sparkling Diwali filled with love, laughter, and endless feasting! 🪔✨ We are open today for your celebratory family dinner. Come, make memories over food. ❤️ #HappyDiwali #FestivalOfLights #CelebrationTime"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "✨ Happy Diwali from [Restaurant Name]! ✨\n\nThis festive season, bring your family together for 'Diwali Milan'—an exclusive dine-in culinary experience. \n\nWe are serving a specially curated 4-course festive menu featuring our signature Kesar Pista Shahi Tukda! 🪔\n\n⚠️ Due to high ingredients standards, we are preparing only 20 exclusive sets per day.\n\nReserve your family table today: [Link]"
+        },
+        {
+          "template": "Planning your family Diwali dinner? 🪔\n\nMake it unforgettable at [Restaurant Name]! \n\nBook a table for 5+ guests today and receive a complimentary Festive Gift Box featuring our handmade artisanal sweets (worth ₹500) on us! 🎁\n\nOnly a few spots left for tonight. Click to book your table instantly: [Link]"
+        },
+        {
+          "template": "🚨 Last Chance for the Ultimate Diwali Feast! 🚨\n\nOur kitchen capacity for our special 'Diwali Milan' menu is strictly capped at 20 tables daily, and we are almost sold out for tonight!\n\nTreat your family to a night of glowing ambiance, royal curries, and rich traditional desserts. ✨\n\nSecure the last remaining tables here: [Link] or reply 'BOOK' to this message!"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Celebration Packages for Your Team at [Restaurant Name]\n\nDear Human Resources / Engagement Team,\n\nAs the festival of lights approaches, it is time to celebrate the hard work and dedication of your team. This Diwali, let us host your team for a memorable bonding experience over an exquisite, traditional feast.\n\nWe are delighted to present our exclusive 'Diwali Milan' Corporate Dine-In Package, tailored specifically for small-to-medium teams looking for premium quality, warm hospitality, and a beautifully decorated festive ambiance.\n\nOur Exclusive Corporate Offer:\n- A curated 4-course festive lunch/dinner featuring signature dishes like our Paneer Dilkhush Tikka and Zafrani Murgh Biryani.\n- Dedicated, beautifully decorated seating area with traditional festive motifs.\n- Complimentary customized desk-gift boxes of artisanal sweets for all attendees.\n- Special Group Discount: For corporate bookings of 10 to 20 guests, we are offering a flat complimentary beverage package or a custom 15% discount (capped within our seasonal ₹4,000 corporate privilege budget).\n\nBecause we source fresh, high-quality ingredients daily, our kitchen capacity for this festive special is strictly capped at 20 curated covers per day to maintain unmatched culinary standards. \n\nWe would love to help you plan the perfect festive lunch or dinner for your team. Please reach out to us at [Phone Number] or reply directly to this email to block your preferred date.\n\nWishing you and your organization a very Happy and Prosperous Diwali!\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Campaign Strategist\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Milan at Spice Garden: Savor the Glow of Togetherness. Special 4-Course Festive Platter. ₹799/person. Available Oct 28–Nov 3. Book a table for 5+ and get a complimentary Box of Artisanal Mithai (Value ₹500). 🪔 [Book: link] Only 20 exclusive sets prepared daily."
+    },
+    "timestamp": "2026-05-21T12:16:22.346Z"
+  },
+  {
+    "id": "c57cee57-8931-4e40-a102-2e9a01f49fd3",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Deepavali Utsav: The Grand Family Feast",
+        "tagline": "Light Up Your Hearts, We'll Light Up Your Plate! 🪔"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Zafrani Paneer Tikka",
+          "description": "Rich cottage cheese cubes marinated in saffron, cream, and hand-ground spices, grilled to golden perfection in the tandoor."
+        },
+        {
+          "itemName": "Shahi Subz Dum Biryani",
+          "description": "Premium long-grain basmati rice layered with seasonal root vegetables, infused with rose water, saffron, and slow-cooked under 'dum'."
+        },
+        {
+          "itemName": "Shrikhand Mille-Feuille",
+          "description": "A modern fusion dessert layering crispy, caramelized puff pastry with traditional cardamom-spiced saffron Shrikhand."
+        },
+        {
+          "itemName": "Royal Elixir Mocktail",
+          "description": "A sparkling festive blend of fresh pomegranate juice, rose water syrup, lime, and a touch of edible gold shimmer."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Reveal",
+          "caption": "Get ready to elevate your Diwali celebrations! 🪔 Our kitchen is prepping something truly royal for you and your family. Stay tuned for the grand menu reveal! #DiwaliFeast #DineIn #FestiveVibes"
+        },
+        {
+          "theme": "Menu Unveiling",
+          "caption": "Introducing the 'Deepavali Utsav' Special Dine-In Menu! 😍 Indulge in rich, slow-cooked delicacies crafted with premium saffron and ghee. Limited to just 20 portions daily for ultimate quality. Book your table now! 🍽️✨ #LimitedEdition #FestiveFlavors"
+        },
+        {
+          "theme": "Dessert Spotlight",
+          "caption": "Sweeten your celebrations with our Shrikhand Mille-Feuille! 🍰 Crispy French pastry meets rich Indian Shrikhand. It's the ultimate Diwali culinary crossover you must try! #SweetTooth #DiwaliSweets #FusionDesserts"
+        },
+        {
+          "theme": "Ambiance Showcase",
+          "caption": "Warm lights, beautiful marigold rangolis, and the aroma of pure ghee. ✨ Experience the authentic warmth of Diwali with your family at our beautifully decorated dine-in hall. Reserve your spot today! #DiwaliAmbiance #FamilyTime #DineIn"
+        },
+        {
+          "theme": "FOMO / Scarcity Alert",
+          "caption": "Only 20 plates of our special 'Deepavali Utsav' thali are curated each day! 🚨 Don't miss out on this exclusive culinary journey. DM us to reserve your family's table tonight. #BookNow #ExclusiveDining #LimitedEdition"
+        },
+        {
+          "theme": "Group Dine-In Offer",
+          "caption": "Gather the clan! 👨‍👩‍👧‍👦 Book a table for 5 or more today and get a complimentary Festive Sweet Box worth ₹200 to take home. Offer valid for the first 20 bookings only! 🎁 #DiwaliGifting #FamilyGathering"
+        },
+        {
+          "theme": "Festival Wishes",
+          "caption": "Wishing you a sparkling, joyful, and delicious Diwali from our family to yours! 🪔✨ Celebrate prosperity and love over a grand feast today. We are open and ready to host you! #HappyDiwali #FestiveFeast #DineIn"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Treat your family to a Royal Diwali Feast! This festive season, step away from the kitchen and let us pamper you with our 'Deepavali Utsav' Special Dine-In Menu. Enjoy our limited-edition Zafrani Paneer and fusion Shrikhand Mille-Feuille. 🌟 To maintain absolute quality, we are preparing only 20 special sets daily. Reserve your table now and get a complimentary welcome Royal Elixir Mocktail! 🍹 Book here: [Link] - [Restaurant Name]"
+        },
+        {
+          "template": "✨ Limited Slots Left for the Grand Diwali Milan! ✨ Celebrate the festival of lights with an unforgettable dine-in experience. Book a table for 5+ family members and receive an exclusive Festive Sweet Box worth ₹200 on us! 🎁 (Only for the first 20 bookings!). Create delicious memories together. 👨‍👩‍👧‍👦 Reserve your table now: [Link] or call [Phone Number]"
+        },
+        {
+          "template": "🪔 Final Alert: Only 8 slots left for our Diwali Special Feast tonight! Don't miss out on our limited-run Shahi Dum Biryani and signature festive desserts. Treat your family to the best fine-dining hospitality in town. ✨ Secure your table in the next 30 minutes to claim your booking bonus: [Link]. Happy Diwali! 🪔"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Dine-In Packages for Your Team at [Restaurant Name]\n\nDear Human Resources / Team Lead,\n\nWith the festive spirit of Diwali in the air, it is the perfect time to celebrate your team’s hard work, dedication, and achievements this year. \n\nAt [Restaurant Name], we are delighted to introduce our exclusive 'Deepavali Utsav' Dine-In Program, tailored specifically for corporate teams. We offer a premium, curated multi-course festive lunch and dinner menu that highlights traditional Indian culinary heritage with a modern, elegant twist. \n\nWhy choose [Restaurant Name] for your team's celebration?\n- Handcrafted Menu: From our signature Zafrani Paneer to artisanal festive desserts.\n- Exclusive Dining Ambiance: Beautifully decorated festive-themed space.\n- Corporate Benefit: For group bookings of 15 or more, we are offering a complimentary custom Festive Sweet Box (worth ₹200 each) for every team member to take home, up to a total corporate sponsorship limit of ₹4,000.\n\nPlease note that our premium kitchen capacity is strictly limited to 20 special feast packages per seating to ensure the highest standards of service and taste. \n\nWe would love to host your team and make this Diwali truly memorable. Please let us know your preferred dates, and our team will customize a packages that perfectly fits your requirements.\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Campaign Strategist\n[Restaurant Name]\n[Contact Info]",
+      "exampleOutput": "Deepavali Utsav at Spice Craft: Light Up Your Hearts, We'll Light Up Your Plate! Special Dine-In Feast — 4 curated courses. ₹799/person. Available Nov 10–16. Book a table for 5+ and get a complimentary Festive Sweet Box worth ₹200 (first 20 bookings). 🪔 [Book: link] Only 20 exclusive servings prepared daily."
+    },
+    "timestamp": "2026-05-21T12:20:01.193Z"
+  },
+  {
+    "id": "c9038a84-ef1d-4817-ba14-ba81de033314",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Royal Diwali Milan",
+        "tagline": "Feast, Glow, and Celebrate Together"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Jugalbandi Platter",
+          "description": "An exquisite assortment of stuffed Paneer Tikka, Hara Bhara Kebab, and Melt-in-mouth Dahi Ke Sholay, served with mint chutney."
+        },
+        {
+          "itemName": "Diwali Maha Thali",
+          "description": "A grand presentation of 12 traditional delicacies including Shahi Paneer, Dal Makhani, Kashmiri Pulao, and freshly baked Butter Naan. (Limited to 20 servings daily)."
+        },
+        {
+          "itemName": "Kesariya Elaichi Shrikhand",
+          "description": "Rich, creamy strained yogurt infused with saffron, cardamom, and topped with chopped pistachios and edible silver foil."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Teaser",
+          "caption": "Something grand is cooking this festive season! 🪔 Get ready to experience a royal feast with your loved ones. Stay tuned! #DiwaliFeast #ComingSoon"
+        },
+        {
+          "theme": "Menu Unveiling",
+          "caption": "Presenting the 'Diwali Maha Thali'—12 exquisite delicacies crafted for the ultimate festive indulgence. 🍛 Highly exclusive: Only 20 thalis prepared daily! Book yours now. #ExclusiveDiwali #RoyalFeast"
+        },
+        {
+          "theme": "Ambiance Reveal",
+          "caption": "Step into a world of marigolds, fairy lights, and warm hospitality. ✨ Experience the true joy of dining with family this Diwali. Reserve your table today! #DineIn #FestiveVibes"
+        },
+        {
+          "theme": "Early Bird Offer",
+          "caption": "Gather the clan! 👨‍👩‍👧‍👦 Book a table for 4 or more and get a complimentary Kesariya Shrikhand platter on us. Limited bookings available under our festive budget! [Link in Bio]"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "Watch our master chefs handcrafting the Shahi Jugalbandi Platter with love and festive cheer. 👨‍🍳 Fresh, authentic, and absolutely delicious. #KitchenSecrets #DiwaliSpecial"
+        },
+        {
+          "theme": "Urgency Alert",
+          "caption": "Our limited 20 daily thalis are selling out fast for Diwali week! ⏳ Don't miss out on this royal experience. Click the link in bio to secure your table now!"
+        },
+        {
+          "theme": "Diwali Wishes",
+          "caption": "Wishing you and your family a sparkling Diwali filled with love, laughter, and lip-smacking food! 🪔 Celebrate today with our Royal Dine-in Experience. #HappyDiwali #FeastTime"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "✨ Light up your Diwali with a Royal Feast! ✨\n\nThis festive season, bring your family together for our exclusive 'Royal Diwali Milan' dine-in experience. \n\nIndulge in our limited-edition 'Diwali Maha Thali' featuring 12 hand-crafted traditional delicacies. \n\n⚠️ Only 20 thalis available daily to ensure peak culinary perfection!\n\nBook your table now: [Insert Link]\nHappy Diwali! 🪔"
+        },
+        {
+          "template": "🎁 Festive Treat Alert! 🎁\n\nPlanning a family dinner this Diwali? We’ve got a sweet surprise for you!\n\nBook a table for 4 or more, and get a COMPLIMENTARY Kesariya Elaichi Shrikhand Platter to sweeten your celebrations! (Offer valid for the first 20 bookings only).\n\nReserve your royal spot now: [Insert Link] 🪔✨"
+        },
+        {
+          "template": "⏳ Almost Sold Out! ⏳\n\nOur exclusive Diwali tables are filling up fast. Don't miss out on the finest festive dine-in experience in town with your loved ones.\n\nEnjoy beautiful ambiance, soulful music, and our signature Shahi Platter. \n\n👉 Tap here to book your table instantly: [Insert Link]\nLet's make this Diwali memorable! 🪔"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Corporate Feast & Team Celebrations\n\nDear [HR Manager/Team Lead Name],\n\nWith the festival of lights just around the corner, it is the perfect time to celebrate achievements, foster togetherness, and express gratitude to your hardworking team.\n\n[Restaurant Name] invites your organization to experience our exclusive 'Royal Diwali Milan' Dine-In Campaign. We have curated a premium festive dining experience designed to offer your team a memorable celebration filled with authentic Indian hospitality.\n\nOur Special Corporate Package Includes:\n- The Exclusive 'Diwali Maha Thali' (A curated 12-course culinary journey)\n- Festive-themed table decor and ambiance\n- Personalized service with a dedicated host\n\nExclusive Corporate Offer:\nBook a team celebration for 10 or more guests and receive a flat 10% discount on the total bill, plus a complimentary signature dessert box for every attendee. (Note: Due to high demand and a strict daily kitchen limit of 20 specials, we recommend securing your slot at least 3 days in advance).\n\nLet us make your company's Diwali celebration truly luminous and delicious. \n\nTo reserve your corporate table or customize your package, please reply to this email or call us directly at [Phone Number].\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager\n[Restaurant Name]",
+      "exampleOutput": "Royal Diwali Milan at Spice Bistro: Feast, Glow, and Celebrate Together. Diwali Maha Thali — 12 dishes, 1 dessert. ₹799/person. Available Nov 10–16. Book a table for 4+ and get a complimentary Kesariya Shrikhand platter. 🪔 [Book: link] Only 20 Thali sets available per day."
+    },
+    "timestamp": "2026-05-21T12:21:58.505Z"
+  },
+  {
+    "id": "cc55aec0-0aad-4d73-9ea7-8b6a5c1f66a9",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "The Royal Deepavali Milan",
+        "tagline": "Light Up Your Senses, One Royal Feast at a Time"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Zaffrani Jugalbandi Thali",
+          "description": "An exquisite royal platter featuring saffron-infused Paneer Pasanda, slow-cooked Dal Maharaja, Kashmiri Pulao, and handmade butter naan."
+        },
+        {
+          "itemName": "Anjeer Khoya Kebab",
+          "description": "Melt-in-the-mouth artisanal kebabs made with premium figs, reduced milk, and aromatic spices, pan-seared to golden perfection."
+        },
+        {
+          "itemName": "Swarna Sparkle Rabri Jamun",
+          "description": "Warm, syrup-soaked Gulab Jamuns layered over chilled, cardamom-infused Rabri, garnished with edible silver leaf and pistachios."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Royal Reveal",
+          "caption": "🪔 This Diwali, step into a world of royal flavors! Introducing 'The Royal Deepavali Milan'—an exclusive dine-in experience curated for family bonding. Experience premium festive dining like never before. Bookings open now! ✨ #DiwaliFeast #RoyalDining #FestiveVibes"
+        },
+        {
+          "theme": "The Exclusive 20",
+          "caption": "Quality over quantity is our festive promise. 🍽️ We are handcrafting only 20 special Shahi Jugalbandi Thalis every evening to maintain absolute perfection. Reserve your table now to secure this limited culinary masterpiece! 👑 #LimitedEdition #GourmetDiwali #ExclusiveDineIn"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "Saffron, cardamom, and lots of festive love! 💛 Our chefs are busy prepping the exquisite Anjeer Khoya Kebabs for tonight's guests. Gather your family and celebrate the warmth of togetherness at our table. 🪔 #ChefSpecial #DiwaliKitchen #DineInExclusives"
+        },
+        {
+          "theme": "The Sweet Finale",
+          "caption": "No Diwali is complete without sweet indulgences! 😍 Treat your loved ones to our Swarna Sparkle Rabri Jamun—a divine fusion of warmth and chill. Complimentary for tables of 5 or more! Book today. 🍨✨ #DiwaliSweets #DessertLovers #FestiveDining"
+        },
+        {
+          "theme": "Dine-In Ambiance Sneak Peek",
+          "caption": "Warm fairy lights, marigold decors, and the aroma of authentic royal spices. 🌟 We've transformed our space into a festive haven for you. Bring your family for the perfect Diwali dinner photoshoot! 📸✨ #DiwaliDecor #FestiveAmbiance #FamilyDinner"
+        },
+        {
+          "theme": "The Sparkle Group Offer",
+          "caption": "Festive feasts are best enjoyed together! 👥 Bring your squad of 6 or more and unlock a complimentary celebratory mocktail round on us to light up your evening. Limited to the first 20 tables daily! 🍹🪔 #GroupDining #DiwaliOffers #CelebrationTime"
+        },
+        {
+          "theme": "Happy Diwali Wishes",
+          "caption": "Wishing you and your family a sparkling, prosperous, and delicious Diwali! 🪔✨ May your life be filled with sweetness and light. We are open today for a warm, hassle-free festive dinner. Join us! 🍽️💛 #HappyDiwali #FestiveJoy #CelebrateWithUs"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 *Light Up Your Diwali at [Restaurant Name]!* 🪔\n\nThis festive season, skip the kitchen hassle and treat your family to our exclusive *Royal Deepavali Milan* dine-in experience.\n\n👑 *Highlight of the Season:* Our handcrafted *Shahi Zaffrani Jugalbandi Thali* (Only 20 plates prepared daily to ensure royal perfection!)\n\n🎁 *Exclusive Early Bird Offer:* Book a table for 4+ today and get a complimentary *Swarna Sparkle Rabri Jamun Platter* worth ₹400!\n\n✨ Limited tables left. Reserve yours now:\n👉 [Link to Book] or reply \"BOOK\" to this message."
+        },
+        {
+          "template": "✨ *Only 20 Royal Thalis Daily! Have you reserved yours?* ✨\n\nDear Foodie, at [Restaurant Name], we believe Diwali celebrations should be intimate and premium. That's why our Chef is preparing only *20 exclusive Shahi Thalis* per day using heritage recipes.\n\nBring your loved ones for an evening of luxury, glowing ambiance, and unforgettable tastes. \n\n👪 *Special Family Offer:* Book a table of 6+ and get a *complimentary round of our signature Kesari Mocktails*! \n\n📅 Date: Valid till Nov 3\n📞 Click here to book your slot instantly: [Link to Book]"
+        },
+        {
+          "template": "🪔 *Happy Diwali from [Restaurant Name]!* 🪔\n\nAs you celebrate the festival of lights, let us take care of your festive dinner tonight! Bring your family, capture beautiful memories in our specially decorated dine-in zone, and enjoy our legendary *Anjeer Khoya Kebabs*.\n\nSlots for tonight's exclusive 20-Thali menu are filling fast. Avoid the waitlist!\n\n👉 Secure your table for tonight's grand dinner here: [Link to Book] \n\nHave a blessed, prosperous, and delicious Diwali! ✨"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Host Your Corporate Diwali Milan Dinner at [Restaurant Name] – Exclusive Group Packages Inside\n\nDear HR Partner / Corporate Liaison,\n\nAs the festival of lights approaches, it is time to appreciate your team's hard work and foster stronger bonds. This year, move beyond traditional dry fruit boxes and gift your team an unforgettable experience of togetherness.\n\n[Restaurant Name] cordially invites your organization to host your official Diwali Team Dinner with our specially curated festive campaign: \"The Royal Deepavali Milan\".\n\nWhy Choose Us for Your Team Dinner?\n1. Premium Festive Ambiance: Beautiful traditional marigold and light-up decors setting the perfect celebratory mood.\n2. Exclusive Royal Menu: Featuring our limited-edition Shahi Zaffrani Thalis and artisan-crafted desserts.\n3. Dedicated Service: Flawless dine-in hospitality tailored for corporate groups.\n\nCorporate Exclusive Privilege:\nFor bookings of 15 guests or more, we are pleased to offer a flat 10% discount on the total bill OR a complimentary premium mocktail & dessert platter for the entire team (valued up to ₹4,000 package credit).\n\nAs we host only a limited number of corporate tables per evening to maintain premium service standards, we recommend reserving your date in advance.\n\nPlease find our detailed menu package attached. To customize your menu or block your date, please contact our Guest Relations Manager at [Phone Number] or reply to this email.\n\nWishing you and your team a prosperous and Happy Diwali!\n\nWarm regards,\n\n[Your Name]\n[Your Title]\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Light up your senses. Special Shahi Thali — 9 dishes, 1 royal dessert. ₹799/person. Available Oct 28–Nov 3. Book a table for 6+ and get a complimentary Gulab Jamun & Rabri platter. 🪔 [Book: link] Only 20 Thali sets prepared daily."
+    },
+    "timestamp": "2026-05-21T12:24:02.842Z"
+  },
+  {
+    "id": "6a9c4f96-0147-49d1-bb4e-7e9e279bcb97",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Shubh Deepavali Milap",
+        "tagline": "Feast, Bond, and Celebrate: The Ultimate Diwali Dine-in Experience!"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Kesariya Thali",
+          "description": "A grand royal platter featuring 11 festive delicacies, saffron-infused curries, and artisanal breads. (Strictly limited to 20 portions per day)"
+        },
+        {
+          "itemName": "Kurkure Paneer Lifafa",
+          "description": "Crispy golden pastry envelopes stuffed with rich spiced cottage cheese, dry fruits, and served with tangy mint-pomegranate chutney."
+        },
+        {
+          "itemName": "Moti Choor Rabdi Parfait",
+          "description": "A luscious fusion dessert layering traditional crumbled motichoor ladoos with slow-reduced saffron rabdi and silver leaf."
+        },
+        {
+          "itemName": "Zafrani Murgh Tikka",
+          "description": "Tender chicken chunks marinated overnight in a rich blend of saffron, cream, and hand-ground royal spices, chargrilled to perfection."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Festive Countdown",
+          "caption": "The festival of lights is almost here! 🪔 This Diwali, step away from the kitchen and let us pamper you. Gather your family for a royal dine-in experience at [Restaurant Name]. Table bookings now open! 🍽️✨ #DiwaliFeast #DineIn #FestiveVibes"
+        },
+        {
+          "theme": "Exclusive Menu Reveal",
+          "caption": "Presenting our masterpiece: The Shahi Kesariya Thali! 🌟 Rich, aromatic, and curated for royalty. Because quality takes time, we are crafting only 20 of these exclusive thalis per day. Secure yours now! 📞✨ [Link in Bio] #LimitedEdition #DiwaliSpecial #Gourmet"
+        },
+        {
+          "theme": "Ambience Teaser",
+          "caption": "Warm lights, festive music, and the aroma of sizzling kebabs. ✨ We’ve dressed up our space to feel like home, but with a touch of royal luxury. Bring your loved ones to [Restaurant Name] tonight! 🪔❤️ #DiwaliDecor #FamilyTime #DineOut"
+        },
+        {
+          "theme": "Mid-week Family Offer",
+          "caption": "Diwali is best celebrated together! 👨‍👩‍👧‍👦 Bring your squad of 6 or more and enjoy a complimentary 'Moti Choor Rabdi Parfait' dessert platter on us! Limited tables available daily. Book your spot today! 🔗👇 #DiwaliOffer #SweetTreats #FestiveDining"
+        },
+        {
+          "theme": "Chef’s Special Showcase",
+          "caption": "Go behind the scenes! Our head chef is putting the finishing touches on our signature Kurkure Paneer Lifafa. 👨‍🍳 Savory, crispy, and bursting with festive flavors. Come taste the magic! 🪔 #ChefSpecial #DineInOnly #Diwali2023"
+        },
+        {
+          "theme": "Diwali Eve Greetings",
+          "caption": "Wishing you and your family a sparkling and delicious Diwali! 🪔 Join us tonight for a grand festive feast with your loved ones. Make memories over platefuls of joy. ✨ Reserve a table: [Link] #HappyDiwali #FestiveDinner #Celebration"
+        },
+        {
+          "theme": "Last Chance Reminder",
+          "caption": "Our limited-edition Diwali menu ends tomorrow! 🚨 Don't miss out on the final 20 Shahi Kesariya Thalis of the season. Grab your family and head over to [Restaurant Name] tonight! 🏃‍♂️💨 #LastCall #DiwaliFeast #LimitedMenu"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 This Diwali, skip the cooking and enjoy the celebration! Treat your family to a royal dine-in experience at [Restaurant Name]. Taste our exclusive *Shahi Kesariya Thali* (Only 20 thalis prepared daily!). Reserve your table early to avoid the festive rush. Click here to book your table: [Link] ✨"
+        },
+        {
+          "template": "✨ Family, Festivities, and Flavor! 🪔 Celebrate Diwali with your loved ones at [Restaurant Name]. Book a table for a group of 6 or more and receive a *Complimentary Fusion Dessert Platter* worth ₹500 on the house! Limited slots left for this weekend. Reserve yours now: [Link] 🍽️"
+        },
+        {
+          "template": "🪔 The lights are glowing, and the tandoor is hot! Today is the final day of our exclusive 'Shubh Deepavali Milap' feast. Don't miss your last chance to try our limited-edition menu with your family. Walk-ins welcome, but tables are filling fast! Book here: [Link] 📞"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Corporate Dining Packages at [Restaurant Name]\n\nDear HR / Corporate Engagement Team,\n\nAs the festive season of Diwali approaches, it is time to appreciate and celebrate the hard work of your team. This year, step away from traditional dry fruit boxes and gift your employees an unforgettable culinary experience.\n\n[Restaurant Name] cordially invites your company to celebrate Diwali with our exclusive dine-in package: 'Shubh Deepavali Milap'. We offer curated multi-course festive menus, impeccable service, and a beautifully decorated environment perfect for corporate team dinners, client entertainment, and department lunches.\n\nExclusive Corporate Benefits for Group Bookings (15+ guests):\n1. A complimentary festive mocktail/welcome drink for all attendees.\n2. Customized menu options to suit all dietary preferences.\n3. An exclusive 10% group discount on the total food bill.\n4. Dedicated service staff to ensure a seamless dining experience.\n\nOur kitchen capacity for our premium Diwali specials is strictly capped at 20 portions per day to maintain absolute gourmet quality, so we highly recommend reserving your date in advance.\n\nLet us host your team and make this Diwali truly memorable. To view our curated menus or to customize your corporate booking, please reply to this email or contact our Event Coordinator directly at [Phone Number].\n\nWishing you and your organization a prosperous and happy Diwali!\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Campaign Director\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Feast, Bond, and Celebrate. Shahi Kesariya Thali — 11 dishes, 1 dessert. ₹799/person. Available Nov 10–Nov 16. Book a table for 6+ and get a complimentary Rabdi Parfait platter. 🪔 [Book: link] Only 20 Thali sets per day."
+    },
+    "timestamp": "2026-05-21T15:50:10.688Z"
+  },
+  {
+    "id": "3355e07e-fc14-4304-9d1a-5e729ac5918a",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Diwali Milan Table",
+        "tagline": "Savour the Glow of Togetherness"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Jugalbandi Platter",
+          "description": "An artisanal starter platter featuring gold-leaf brushed Paneer Tikka and melt-in-the-mouth Dahi Ke Sholay."
+        },
+        {
+          "itemName": "Kesariya Dum Biryani (Claypot)",
+          "description": "Slow-cooked fragrant Basmati rice layered with saffron, fresh garden vegetables, and exotic spices, sealed with a traditional atta dough."
+        },
+        {
+          "itemName": "Shahi Tukda Mille-Feuille",
+          "description": "A modern twist on the classic festive dessert, featuring crispy ghee-fried layers, rich rabri, and a sprinkle of pistachios."
+        },
+        {
+          "itemName": "The Golden Elixir",
+          "description": "A festive mocktail crafted with saffron-infused almond milk, cardamom, and a touch of rose water, topped with edible silver foil."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Festive Reveal",
+          "caption": "🪔 This Diwali, let your celebrations glow brighter! We are introducing our exclusive 'Diwali Milan' Dine-In menu. Handcrafted with love, but highly limited. Book your table today! ✨ #DiwaliMilan #FestiveFeast #DineIn"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "👨‍🍳 Behind every great feast is a kitchen full of passion. Our chefs are prepping the Shahi Dum Biryani for tonight's exclusive 20 seats. Will you be one of the lucky few? 🍛 #BehindTheScenes #ChefSpecial #LimitedEdition"
+        },
+        {
+          "theme": "Dessert Spotlight",
+          "caption": "🍯 End your festive meal on a sweet note! Our Shahi Tukda Mille-Feuille is a crisp, creamy dream. Indulge in traditional flavours reimagined. Only at [Restaurant Name] this week. 🌟 #DessertHeaven #SweetTooth #DiwaliSweets"
+        },
+        {
+          "theme": "Urgency Alert",
+          "caption": "🚨 Only 20 slots daily! Our kitchen capacity is limited to keep the quality unmatched. Bring your family for an unforgettable dine-in experience. Book before we sell out today! 📞 #ExclusiveDining #FestiveVibes #BookNow"
+        },
+        {
+          "theme": "The Golden Elixir Showcase",
+          "caption": "🥂 Raise a toast to prosperity with 'The Golden Elixir'—our signature saffron and cardamom mocktail. Perfectly paired with our festive platter. Come raise a glass with us! ✨ #FestiveDrinks #CheersToDiwali #DineLocal"
+        },
+        {
+          "theme": "Family Feast Offer",
+          "caption": "👨‍👩‍👧‍👦 Diwali is about coming together. Book a table for 4 or more and enjoy a complimentary dessert platter on us! Treat your loved ones to the finest festive dining. ❤️ #FamilyDinner #DiwaliCelebration #FreeDessert"
+        },
+        {
+          "theme": "The Final Countdown",
+          "caption": "⏳ The festival of lights is winding down, and so is our exclusive Diwali Milan Menu. Don't miss out on the season's best flavours. Reserve your table for tonight! 🪔 #LastChance #DiwaliFeast #FestiveVibes"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Celebrate the spirit of Diwali with those who matter most. [Restaurant Name] invites you to our exclusive 'Diwali Milan Table' dine-in experience. Savour our hand-crafted festive specials, including our signature Kesariya Dum Biryani. Because we prioritize perfection, we are limiting this special menu to just 20 servings daily. Book your table now to secure your spot: [Link/Phone Number] ✨"
+        },
+        {
+          "template": "✨ Make this Diwali memorable without the kitchen stress! Gather your family and head to [Restaurant Name] for a royal feast. Book a table for 4 or more today and get a complimentary Shahi Tukda dessert platter on the house. Limited seats available for tonight. Reserve your table now: [Link/Phone Number] 🪔"
+        },
+        {
+          "template": "🚨 Hurry, [Name]! Tonight is the final night of our exclusive 'Diwali Milan' dining experience. Treat your family to a night of glowing ambiance and unmatched festive flavours. Only a few tables left for our 20-portion daily special. Click here to book your final spot: [Link/Phone Number] 🥂"
+        }
+      ],
+      "corporateOfferLetter": "Dear HR Team / Corporate Partner,\n\nSubject: Exclusive Diwali Corporate Dining Packages at [Restaurant Name]\n\nAs the festival of lights approaches, it’s the perfect time to celebrate your team’s hard work and foster a spirit of togetherness. This Diwali, [Restaurant Name] is delighted to present our exclusive 'Diwali Milan' Dine-In Experience, tailored specifically for corporate gatherings.\n\nWe have designed a premium 3-course festive menu featuring handcrafted delicacies like our Shahi Jugalbandi Platter and Kesariya Dum Biryani, prepared by our master chefs. To ensure an exceptional and intimate dining experience, we limit our kitchen output to just 20 premium specials daily.\n\nExclusive Corporate Offer:\nFor groups of 10 or more, we are offering a special 15% discount on our curated set menu, along with a complimentary round of our signature festive mocktail, 'The Golden Elixir', for all attendees.\n\nWe would love to host your team and help you create lasting memories. Please find our menu details attached. To ensure availability during this busy festive week, we recommend booking at least 4 days in advance.\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Campaign Strategist\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Savour the Glow of Togetherness. Curated 3-course festive menu. ₹699/person. Available Oct 28–Nov 3. Book a table for 4+ and get a complimentary Shahi Tukda platter. 🪔 [Book: 9876543210] Only 20 special sets prepared daily."
+    },
+    "timestamp": "2026-05-22T05:26:10.142Z"
+  },
+  {
+    "id": "f62791f2-6ae0-4d7e-b3ac-7209ef2a8e92",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "The Royal Shubh Bhoj",
+        "tagline": "Feast like royalty, celebrate like family this Diwali."
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Shahi Saffron Paneer Tikka",
+          "description": "Cottage cheese cubes marinated in real saffron, hung curd, and stone-ground spices, grilled in a traditional clay oven. (Limited to 20 portions daily)"
+        },
+        {
+          "itemName": "The Shubh Diwali Thali",
+          "description": "An opulent assortment of 3 royal gravies, artisanal dry-fruit kulchas, saffron pulao, and a signature house dessert. (Pre-booking required)"
+        },
+        {
+          "itemName": "Swarna Kheer Pot",
+          "description": "Slow-cooked condensed milk pudding infused with cardamom, saffron, topped with edible gold leaf and roasted pistachios."
+        },
+        {
+          "itemName": "Anar-Rose Mocktail Sparks",
+          "description": "A refreshing festive blend of fresh pomegranate juice, organic rose water, and sparkling soda served with dry-ice smoke."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Reveal",
+          "caption": "🪔 This Diwali, we are bringing the royal kitchens of India to your table. Presenting 'The Royal Shubh Bhoj'—an exclusive dine-in experience. Swipe to see what our chefs have curated! 👑 Limited tables. Book your experience now! Link in bio. #DiwaliFeast #RoyalDining #FestiveFlavors"
+        },
+        {
+          "theme": "Behind the Scenes",
+          "caption": "👩‍🍳 Behind every great feast is a kitchen full of passion. Our chefs are hand-rolling dry-fruit kulchas and infusing saffron for the ultimate Shubh Diwali Thali. We only make 20 portions of this special menu daily to ensure perfection in every bite. Tap the link in bio to reserve yours! ✨ #ChefsOfInstagram #DiwaliSpecials #FreshlyMade"
+        },
+        {
+          "theme": "Ambiance & Aesthetics",
+          "caption": "🕯️ Warm lights, beautiful marigold decor, and the aroma of pure ghee sweets. Your perfect family dinner spot this Diwali is ready. Bring your loved ones and create memories that shine. ✨ Book a table of 4 or more and receive a festive surprise! 🎁 #DiwaliDecor #FamilyDinner #DineIn"
+        },
+        {
+          "theme": "The Hero Dish Spotlight",
+          "caption": "Saffron, cardamom, and edible gold leaf—our Swarna Kheer Pot is a masterpiece of traditional dessert making. 🍨 Make sure to save room for dessert when you dine with us this festive week. 🪔 #FestiveDesserts #SaffronKheer #DiwaliSweetness"
+        },
+        {
+          "theme": "Group Booking Offer",
+          "caption": "Celebrating Diwali with your squad? 🎉 Gather your friends and family for 'The Royal Shubh Bhoj'. Book a table for 5+ guests and get a flat ₹500 off your total bill! (Use code DIWALI500 on booking). Let the celebrations begin! 🪔 #GroupDining #DiwaliCelebration #Gatherings"
+        },
+        {
+          "theme": "Urgency & Exclusivity",
+          "caption": "🚨 Only 20 Shubh Diwali Thalis are prepared each day to maintain absolute authenticity and freshness. 14 of tonight's portions are already spoken for! Reserve your table now before the kitchen runs out! 🍽️🏃‍♂️ #LimitedEdition #ExclusiveMenu #ReserveNow"
+        },
+        {
+          "theme": "Happy Diwali Wishes",
+          "caption": "✨ Happy Diwali from our family to yours! May your year be as bright as a diya and as sweet as our Swarna Kheer. We are open today for festive family lunches and dinners. Come celebrate with us! 🪔💛 #HappyDiwali #FestivalOfLights #FestiveFeast"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 *Celebrate Diwali with The Royal Shubh Bhoj!* 🪔\n\nDear [Name], \n\nThis festive season, treat your family to a royal dining experience at *[Restaurant Name]*. \n\nOur chefs have curated an exclusive *Shubh Diwali Thali* featuring rich saffron gravies, artisanal breads, and decadent desserts. \n\n⚠️ *Strictly limited to 20 portions daily* to guarantee unmatched quality. \n\n✨ Book your table now and secure your festive feast:\n👉 [Booking Link]\n\nHappy Diwali!"
+        },
+        {
+          "template": "🎉 *Diwali Family Reunion? We've Got the Feast Covered!* 🎉\n\nHi [Name], planning a get-together with family or friends this Diwali week?\n\nGather around our beautifully decorated tables and enjoy our limited-edition festive menu. \n\n🎁 *EXCLUSIVE OFFER:* Book a table for *4 or more guests* and get a *Complimentary Swarna Kheer Platter* to sweeten your celebrations! (Value: ₹450)\n\nReserve your table today (Only 5 slots left for tonight!):\n👉 [Booking Link]\n\nLet’s make this Diwali delicious! 🪔"
+        },
+        {
+          "template": "⏳ *Last Chance for Diwali Royalty!* ⏳\n\nHi [Name], our Diwali-special *Royal Shubh Bhoj* campaign ends this Sunday. \n\nOur kitchen is preparing the final daily batches of 20 special Thalis. Don't miss out on the most talked-about festive meal of the season! \n\n✨ Use code *DIWALI10* to get 10% off your dine-in bill for tables booked today. \n\n👉 Reserve your table now: [Booking Link]\n\nCelebrate the final festive weekend with us! 🪔"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Corporate Dining & Celebration Packages at [Restaurant Name]\n\nDear Human Resources / Engagement Team,\n\nWith the festival of lights just around the corner, it’s time to celebrate the hard work and success of your team. This Diwali, gift your employees an unforgettable culinary experience with our exclusive corporate dining package: \"The Royal Shubh Bhoj.\"\n\nAt [Restaurant Name], we have curated a premium dine-in experience tailored specifically for corporate teams. Our festive menu features artisan mocktails, rich Mughlai and Indian mains, and hand-crafted traditional desserts, all served in an elegant, beautifully decorated festive ambiance.\n\nExclusive Corporate Benefits:\n- Custom-designed prefix menus to fit your team's preferences.\n- Priority table reservations with dedicated service staff.\n- A complimentary round of our signature Swarna Kheer for all attendees.\n- Flat 15% discount on group bookings of 10 or more guests (Total savings up to ₹4,000 per booking).\n\nWe would love to host your team for a memorable Diwali lunch or dinner. As we have a daily kitchen limit of 20 portions for our signature festive specials, we recommend reserving your slots at the earliest.\n\nPlease reply directly to this email or call our corporate relations manager at [Phone Number] to customize your menu and secure your tables.\n\nWishing you and your organization a prosperous and Happy Diwali!\n\nWarm regards,\n\n[Your Name]  \n[Your Title]  \n[Restaurant Name]  \n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Feast like royalty, celebrate like family. Royal Shubh Bhoj Thali — 7 dishes, 2 desserts. ₹699/person. Available Nov 10–Nov 16. Book a table for 4+ and get a complimentary Swarna Kheer Pot. 🪔 [Book: link] Only 20 Thali sets per day."
+    },
+    "timestamp": "2026-05-22T05:27:38.708Z"
+  },
+  {
+    "id": "9482eee4-b650-4a05-bb02-6fec76459155",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "The Royal Shahi Diwali Feast",
+        "tagline": "Feast Like Royalty, Celebrate Like Family"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Swarna Shahi Paneer Tikka",
+          "description": "Premium cottage cheese cubes marinated in saffron-infused yogurt, grilled to perfection, and garnished with delicate edible gold leaf."
+        },
+        {
+          "itemName": "Kesariya Dum Biryani-e-Khas",
+          "description": "Fragrant long-grain basmati rice and slow-cooked vegetables/meat layered with saffron, rose water, and caramelized onions, sealed in a traditional clay handi."
+        },
+        {
+          "itemName": "Shahi Jugalbandi Platter",
+          "description": "A curated assortment of our signature kebabs, served with mint-coriander chutney and house-special pickled onions."
+        },
+        {
+          "itemName": "Elaan-e-Mithai Assortment",
+          "description": "A luxury dessert trio of warm pistachio-stuffed Gulab Jamun, rich Kesar Phirni, and baked Moong Dal Halwa."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Royal Unveiling",
+          "caption": "🪔 This Diwali, step into a world of royal flavors! Introducing our exclusive 'Shahi Diwali Feast'—handcrafted with love, tradition, and a touch of gold. ✨ Limited to just 20 exclusive dine-in platters per day to ensure culinary perfection. Book your royal table today! 🍽️ #RoyalDiwali #FestiveFeast #DineInSpecial"
+        },
+        {
+          "theme": "The Sweet Symphony",
+          "caption": "No Diwali celebration is complete without some sweetness! 😋 Indulge in our 'Elaan-e-Mithai Assortment'—a rich fusion of tradition and luxury. Reserve a table for 6+ guests and get a complimentary box of artisanal sweets! 🎁✨ Link in bio to book. #DiwaliSweets #DessertLovers #FestiveTreats"
+        },
+        {
+          "theme": "Behind the Royal Kitchen",
+          "caption": "👨‍🍳 Behind the scenes! Our Master Chef is preparing the legendary saffron marinade for the Swarna Shahi Paneer Tikka. Since we only prepare 20 portions of our special menu daily, every single plate is a masterpiece. 🌟 Experience the magic live tonight! #ChefSpecial #DiwaliFlavors #LimitedEdition"
+        },
+        {
+          "theme": "Family Feast & Festivity",
+          "caption": "🪔 Diwali is all about family, laughter, and unforgettable feasts. Gather your loved ones and let us pamper you with a royal dining experience. Reserve a table of 6 or more and receive a special festive surprise on us! 🕯️❤️ #FamilyTime #DiwaliDineIn #FestiveVibes"
+        },
+        {
+          "theme": "The Golden Sizzle",
+          "caption": "Hear that sizzle? 🔥 That is the sound of our Shahi Jugalbandi Platter making its way to your table. Perfectly charred, bursting with spices, and fit for royalty. Book your table now to taste the absolute best of Diwali! 🪔✨ #KebabLove #DiwaliFeast #GourmetDining"
+        },
+        {
+          "theme": "Corporate Festive Dinner",
+          "caption": "💼 Looking for the perfect venue to treat your team this festive season? Elevate your corporate Diwali dinners with our custom Shahi Thali menu. Private dining options and customized packages available. DM us or email to book! 🥂✨ #CorporateDiwali #TeamDinner #FestiveCelebration"
+        },
+        {
+          "theme": "Final Countdown to Lights",
+          "caption": "⏳ The festival of lights is almost here, and our tables are filling up fast! Don't miss out on our limited-edition Shahi Feast (only 20 plates per day!). Secure your spot for the ultimate family dine-in experience tonight. 🪔✨ Click the link in bio to book instantly! #LastMinuteDiwali #FestiveDining #CelebrateTogether"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 Celebrate Diwali Like Royalty! 🪔\n\nDear [Name],\n\nThis festive season, bring your family together for an unforgettable culinary experience at [Restaurant Name]. Introducing our exclusive 'Royal Shahi Diwali Feast'—a premium dine-in experience featuring hand-crafted traditional delicacies like Swarna Shahi Paneer and Saffron Dum Biryani.\n\n✨ Exclusive Offer: Book a table for 6 or more guests and receive a complimentary Festive Dessert Box (valued at ₹400) to sweeten your celebrations!\n\n⚠️ Due to strict quality standards, we are preparing only 20 special feast platters per day.\n\nReserve your table now: [Link]\n\nHappy Diwali from our family to yours! ✨"
+        },
+        {
+          "template": "✨ Only 20 Platters Daily! Book Your Shahi Diwali Feast Now 🪔\n\nHi [Name],\n\nAt [Restaurant Name], we believe in perfection. That's why our Master Chef is curating only 20 premium 'Shahi Diwali Platters' each day of the festive week. \n\nIndulge in our slow-cooked delicacies, gold-gilded starters, and rich artisanal desserts in a warm, festive ambiance. \n\nTables are filling up quickly for lunch and dinner. Secure your spot now to avoid missing out on this limited-edition culinary journey.\n\n👉 Book your table today: [Link] \n\nLet’s make this Diwali delicious!"
+        },
+        {
+          "template": "🪔 Sweeten Your Diwali Celebrations with [Restaurant Name] 🎁\n\nHi [Name],\n\nStill planning your festive family dinner? Let us take care of the cooking while you create beautiful memories! \n\nTreat your loved ones to our 'Royal Shahi Diwali Feast' tonight. \n\n🎉 Limited Festive Bonus: The next 5 table reservations of 6+ guests will receive a complimentary artisanal Sweet Box worth ₹400! \n\n📞 Tap here to book your table instantly: [Link]\n\nHave a bright and prosperous Diwali! ✨"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Celebration Packages for Your Team at [Restaurant Name]\n\nDear [HR Manager Name / Team Lead Name],\n\nAs the festival of lights approaches, it is time to appreciate your team's hard work and celebrate the spirit of togetherness. \n\n[Restaurant Name] is delighted to present our exclusive \"Royal Shahi Diwali Feast\" group dining packages, specially curated for corporate team lunches and festive dinners. \n\nWe offer a premium, hassle-free dine-in experience featuring traditional, rich Indian delicacies crafted by our Master Chef. To maintain the highest quality and exclusivity, we limit our daily kitchen capacity for these festive specials to just 20 premium platters per session. \n\nOur Exclusive Corporate Benefits Include:\n- Specially curated multi-course Royal Thali/Platter options (Veg & Non-Veg).\n- Complimentary welcome mocktail for all guests.\n- A complimentary premium dry-fruit mithai box (valued at ₹400) for bookings of 10+ guests (First 10 bookings only).\n- Dedicated service staff and customized seating arrangements.\n\nWe would love to host your organization for a memorable festive dining experience. Packages start from just ₹599 per person.\n\nPlease find our detailed menu attached. To secure your preferred date and time, please contact our events team at [Phone Number] or reply to this email.\n\nWarm regards,\n\n[Your Name]\nRestaurant Manager / Campaign Strategist\n[Restaurant Name]\n[Contact Information]",
+      "exampleOutput": "Diwali Feast at Spice Garden: Feast Like Royalty. Royal Shahi Feast — 4-course limited-edition menu. ₹699/person. Available Oct 28–Nov 3. Book a table for 6+ and get a complimentary premium Mithai box worth ₹400. 🪔 [Book: link] Only 20 exclusive sets prepared daily."
+    },
+    "timestamp": "2026-05-22T05:55:41.251Z"
+  },
+  {
+    "id": "ac753e68-5ec4-425f-80cb-685c6a3518a6",
+    "input": {
+      "festivalName": "diwali",
+      "kitchenCapacity": "20",
+      "budget": "4000",
+      "targetSegment": "Dine-in"
+    },
+    "output": {
+      "theme": {
+        "concept": "Shubh Utsav Dine-in Feast",
+        "tagline": "Light up your palate, celebrate the bond"
+      },
+      "menuSuggestions": [
+        {
+          "itemName": "Zaffrani Paneer Tikka Gold",
+          "description": "Succulent cottage cheese cubes marinated in saffron-infused royal spices, grilled to perfection, and garnished with delicate edible gold leaf."
+        },
+        {
+          "itemName": "Subz Miloni Diya Basket",
+          "description": "A crisp, artisanal flour pastry shaped like a traditional Diya, filled with a creamy medley of seasonal green vegetables and mild spices."
+        },
+        {
+          "itemName": "Royal Dum Nazaqat Biryani",
+          "description": "Fragrant long-grain basmati rice and slow-cooked winter vegetables layered with aromatic spices, sealed and cooked under a traditional puff-pastry purdah."
+        },
+        {
+          "itemName": "Kesar Pista Shahi Tukda Mille-Feuille",
+          "description": "A festive fusion of crispy ghee-fried bread layers and rich condensed rabri, finished with premium saffron, pistachios, and silver vark."
+        }
+      ],
+      "socialMediaCalendar": [
+        {
+          "theme": "The Festive Reveal",
+          "caption": "✨ The festival of lights deserves a feast of flavors! This Diwali, step into a world of culinary warmth. Introducing our exclusive 'Shubh Utsav' Dine-in Menu—handcrafted for moments that matter. 🪔 Group bookings now open! Link in bio. #DiwaliFeast #FestiveDining #ShubhUtsav"
+        },
+        {
+          "theme": "Exclusivity Spotlight",
+          "caption": "20. That’s the magic number. ✨ To maintain absolute perfection, our culinary team is preparing only 20 exclusive portions of our signature Diwali specials every day. Secure your table early to experience culinary art like never before! 🍽️ reserve your spot now. #LimitedEdition #ChefSpecials #DiwaliDinner"
+        },
+        {
+          "theme": "Gold On Your Plate",
+          "caption": "Bring a touch of royalty to your Diwali celebrations! ⭐ Taste our Zaffrani Paneer Tikka Gold—infused with saffron and crowned with pure edible gold leaf. Prepared fresh, served warm, and limited to just 20 portions daily. Bring your family over tonight! 🧀✨ #RoyalFeast #GoldTikka #GourmetDiwali"
+        },
+        {
+          "theme": "The Sweet Bond",
+          "caption": "No Diwali celebration is complete without some sweetness! 🥄 Our Kesar Pista Shahi Tukda Mille-Feuille is a crispy, creamy, royal dream. Book a table for 4 or more and get a complimentary dessert platter on us! 🥮 Let's sweeten your family reunions. #DessertHeaven #DiwaliSweets #FamilyTime"
+        },
+        {
+          "theme": "Behind The Scenes",
+          "caption": "🔥 Behind the scenes in our kitchen! Our chefs are meticulously handcrafting each 'Subz Miloni Diya Basket'. Precision, passion, and festive joy go into every single plate. Come taste the love this festive season! 🪔❤️ #KitchenDiaries #ChefLife #DiwaliPrep"
+        },
+        {
+          "theme": "Corporate/Team Dinner",
+          "caption": "Done with the formal emails? Time to bond over hot, steaming Biryani! 💼✨ Bring your team together for a festive lunch that sparks joy. Customized packages and dedicated service await your corporate family. DM us to curate your festive menu! #CorporateDiwali #TeamLunch #FestiveVibes"
+        },
+        {
+          "theme": "Happy Diwali Wishes",
+          "caption": "🪔 Shubh Deepawali from our family to yours! May your homes be filled with light, laughter, and your tables with love and delicious food. We are open today to host your post-pooja family dinner. Let’s celebrate together! 🎉✨ #HappyDiwali #Deepawali2023 #FestiveGathering"
+        }
+      ],
+      "whatsappSequence": [
+        {
+          "template": "🪔 *Light Up Your Diwali with an Exclusive Feast!* \n\nDear [Name], this festive season, skip the kitchen stress and indulge in our limited-edition *Shubh Utsav Dine-in Menu*. \n\n✨ Featuring culinary masterpieces like *Zaffrani Paneer Tikka Gold* and *Shahi Tukda Mille-Feuille*.\n🔥 *Strictly Limited:* We are preparing only 20 portions of these specials daily to ensure unmatched quality.\n\nReserve your table now for a royal family experience: [Link]\nHave a blessed festive week ahead! ✨"
+        },
+        {
+          "template": "🎁 *Diwali Celebration Bonus: Bring the Family!* \n\nHi [Name], family gatherings are best celebrated over a table full of delicacies. \n\nBook a table for *4 or more guests* this week and enjoy a *Complimentary Festive Sweet Platter worth ₹500* on us! 🥮✨\n\nMake your family dinner memorable. \n👉 *Claim Your Table & Offer:* [Link]\n*(Valid for dine-in bookings only. Limited tables per night.)*"
+        },
+        {
+          "template": "🚨 *Last Call for Diwali Dining!* \n\nHi [Name], the festive weekend is here and our tables are filling up fast! 🪔\n\nOnly a few spots remain for our premium *Shubh Utsav* dine-in experience. Don't miss out on trying our *Subz Miloni Diya Baskets*—a true visual and culinary delight.\n\n🔒 Lock in your family dinner before we run out of our daily 20 special slots: [Link]\nLet's make this Diwali delicious! 🍽️"
+        }
+      ],
+      "corporateOfferLetter": "Subject: Exclusive Diwali Celebration Packages for Your Team at [Restaurant Name]\n\nDear Human Resources Team / Club President,\n\nAs the festive season of Diwali approaches, it is time to appreciate the hard work of your teams and foster stronger bonds over delightful experiences. \n\n[Restaurant Name] is pleased to present our curated \"Shubh Utsav Corporate Dining Packages\" designed specifically for festive team lunches and corporate dinners. We offer an upscale, warm dine-in experience that reflects the spirit of Deepawali.\n\nWhy Choose Us for Your Team Celebration?\n- Bespoke Menu: A combination of traditional Indian recipes crafted with modern culinary techniques.\n- Exclusive Festive Specials: Handcrafted items like our signature 'Zaffrani Paneer Tikka Gold' and 'Dum Nazaqat Biryani'.\n- Customization: Menus tailored to meet your group’s dietary preferences.\n- Premium Perks: For corporate gatherings of 15+ guests, we are offering a complimentary curated Diwali Gift Box (gourmet artisanal sweets) for every attendee.\n\nWe have dedicated slots available for both corporate lunches and formal dinners. Given our focus on quality and our limited kitchen capacity of 20 premium portions per dish daily, we recommend reserving your corporate slot at the earliest.\n\nPlease find our detailed menu package options attached. Feel free to reach out directly at [Phone Number] or reply to this email to customize your package and secure your dates.\n\nWishing you and your organization a prosperous and joyous Diwali!\n\nWarm regards,\n\n[Your Name]\nCampaign Strategist & Guest Relations\n[Restaurant Name]\n[Contact Info]",
+      "exampleOutput": "Diwali Feast at Spice Bistro: Light up your palate, celebrate the bond. Shubh Utsav Platter — 4 curated signature dishes. ₹799/person. Available Nov 10–Nov 16. Book a table for 4+ and get a complimentary handcrafted Sweet Platter. 🪔 [Book: link] Only 20 exclusive servings per day."
+    },
+    "timestamp": "2026-05-22T09:00:30.780Z"
+  }
+]

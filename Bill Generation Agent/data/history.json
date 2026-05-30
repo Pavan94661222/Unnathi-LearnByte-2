@@ -1,0 +1,272 @@
+[
+  {
+    "id": "7784c05a-64f7-450d-a7fb-f7b7ffd44c55",
+    "bill": {
+      "billId": "INV-1779372739198",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "bisket",
+          "quantity": 2,
+          "price": 200
+        }
+      ],
+      "subtotal": 400,
+      "tax": 72,
+      "total": 472,
+      "date": "2026-05-21T14:12:19.198Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hi Pavan Kumar R, thank you for shopping with us! You purchased 2 packets of biscuits for a total of ₹472 (including ₹72 tax) on May 21, 2026.",
+        "explanation": "Here is the breakdown of your bill: You bought 2 units of biscuits priced at ₹200 each, making the subtotal ₹400. With an additional tax of ₹72 (18%), your final payable amount is ₹472. We appreciate your business!"
+      },
+      "kannada": {
+        "summary": "ನಮಸ್ಕಾರ ಪವನ್ ಕುಮಾರ್ ಆರ್, ನಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ ಖರೀದಿ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! ನೀವು ಮೇ 21, 2026 ರಂದು ಒಟ್ಟು ₹472 ಕ್ಕೆ (₹72 ತೆರಿಗೆ ಸೇರಿ) 2 ಬಿಸ್ಕೆಟ್ ಪ್ಯಾಕೆಟ್‌ಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ.",
+        "explanation": "ನಿಮ್ಮ ಖರೀದಿಯ ವಿವರಗಳು ಹೀಗಿವೆ: ನೀವು ತಲಾ ₹200 ರಂತೆ 2 ಬಿಸ್ಕೆಟ್‌ಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ, ಇದರ ಉಪಮೊತ್ತ ₹400 ಆಗಿದೆ. ಇದಕ್ಕೆ ₹72 ತೆರಿಗೆ ಸೇರಿ, ಒಟ್ಟು ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ ₹472 ಆಗಿದೆ. ನಿಮ್ಮ ಖರೀದಿಗೆ ಧನ್ಯವಾದಗಳು, ಮತ್ತೊಮ್ಮೆ ಭೇಟಿ ನೀಡಿ!"
+      },
+      "whatsappMessage": "🧾 *INVOICE: INV-1779372739198* 🧾\nDate/ದಿನಾಂಕ: 21-05-2026\n\nDear/ಪ್ರಿಯ *Pavan Kumar R*,\n\nThank you for shopping with us! \nನಮ್ಮಲ್ಲಿ ಖರೀದಿ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! 🙏\n\n🛒 *Items / ವಸ್ತುಗಳು:*\n• Bisket / ಬಿಸ್ಕೆಟ್ (Qty: 2) - ₹400.00\n\n-----------------------------\nSubtotal / ಉಪಮೊತ್ತ: ₹400.00\nTax / ತೆರಿಗೆ: ₹72.00\n💰 *Total / ಒಟ್ಟು ಮೊತ್ತ: ₹472.00*\n-----------------------------\n\nThank you! Visit again! 😊\nಧನ್ಯವಾದಗಳು! ಮತ್ತೊಮ್ಮೆ ಭೇಟಿ ನೀಡಿ! 🌸"
+    },
+    "timestamp": "2026-05-21T14:12:29.162Z"
+  },
+  {
+    "id": "c622ea78-4134-4bb7-9fc4-08ebf79f50cb",
+    "bill": {
+      "billId": "INV-1779375595025",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "bisket",
+          "quantity": 2,
+          "price": 200
+        }
+      ],
+      "subtotal": 400,
+      "tax": 72,
+      "total": 472,
+      "date": "2026-05-21T14:59:55.026Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hello Pavan Kumar R, thank you for your purchase on May 21, 2026. Your total bill amount is ₹472.",
+        "explanation": "You bought 2 packets of biscuits at ₹200 each, which comes to a subtotal of ₹400. With an added tax of ₹72, the final amount payable is ₹472. We appreciate your business!"
+      },
+      "kannada": {
+        "summary": "ಹಲೋ ಪವನ್ ಕುಮಾರ್ ಆರ್ ಅವರೇ, ಮೇ 21, 2026 ರಂದು ನೀವು ನಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ ಖರೀದಿಸಿದ ಒಟ್ಟು ಬಿಲ್ ಮೊತ್ತ ₹472 ಆಗಿದೆ.",
+        "explanation": "ನೀವು ತಲಾ ₹200 ರಂತೆ 2 ಬಿಸ್ಕತ್ ಪ್ಯಾಕೆಟ್‌ಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ, ಇದರ ಉಪಮೊತ್ತ ₹400 ಆಗುತ್ತದೆ. ಇದಕ್ಕೆ ₹72 ತೆರಿಗೆ ಸೇರಿ, ಒಟ್ಟು ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ ₹472 ಆಗಿದೆ. ನಮ್ಮೊಂದಿಗೆ ಶಾಪಿಂಗ್ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!"
+      },
+      "whatsappMessage": "🧾 *INVOICE / ರಶೀದಿ* 🧾\n\nDear *Pavan Kumar R*, thank you for shopping with us! / ಪ್ರೀತಿಯ ಪವನ್ ಕುಮಾರ್ ಆರ್ ಅವರೇ, ನಮ್ಮೊಂದಿಗೆ ಶಾಪಿಂಗ್ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!\n\n🆔 *Bill ID / ಬಿಲ್ ಐಡಿ:* INV-1779375595025\n📅 *Date / ದಿನಾಂಕ:* 21-05-2026\n\n🛍️ *Items / ವಸ್ತುಗಳು:*\n• Biscuit / ಬಿಸ್ಕತ್ (Qty: 2) - ₹400.00\n\n💵 *Payment Details / ಪಾವತಿ ವಿವರಗಳು:*\n• Subtotal / ಉಪಮೊತ್ತ: ₹400.00\n• Tax / ತೆರಿಗೆ: ₹72.00\n• *Total / ಒಟ್ಟು ಮೊತ್ತ: ₹472.00*\n\n🙏 *Thank you, visit again! / ಧನ್ಯವಾದಗಳು, ಮತ್ತೊಮ್ಮೆ ಭೇಟಿ ನೀಡಿ!* 😊"
+    },
+    "timestamp": "2026-05-21T15:00:04.508Z"
+  },
+  {
+    "id": "9170d863-4968-4e75-b94c-59ae9573344e",
+    "bill": {
+      "billId": "INV-1779378865529",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "car",
+          "quantity": 1,
+          "price": 400000
+        }
+      ],
+      "subtotal": 400000,
+      "tax": 72000,
+      "total": 472000,
+      "date": "2026-05-21T15:54:25.529Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hi Pavan Kumar R! Thank you for purchasing your new car with us. Your total amount due is ₹4,72,000, which includes applicable taxes.",
+        "explanation": "Here is the detailed breakdown of your purchase made on May 21, 2026. The showroom price of the car is ₹4,00,000. An 18% tax amounting to ₹72,000 has been applied to this, bringing your final on-road total to ₹4,72,000. Congratulations on your wonderful new purchase!"
+      },
+      "kannada": {
+        "summary": "ನಮಸ್ಕಾರ ಪವನ್ ಕುಮಾರ್ ಆರ್! ನಮ್ಮಲ್ಲಿ ಹೊಸ ಕಾರನ್ನು ಖರೀದಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ತೆರಿಗೆ ಸೇರಿದಂತೆ ನಿಮ್ಮ ಒಟ್ಟು ಬಿಲ್ ಮೊತ್ತ ₹4,72,000 ಆಗಿದೆ.",
+        "explanation": "ಮೇ 21, 2026 ರಂದು ನೀವು ಮಾಡಿದ ಖರೀದಿಯ ವಿವರ ಇಲ್ಲಿದೆ. ಕಾರಿನ ಮೂಲ ಬೆಲೆ ₹4,00,000 ಆಗಿದ್ದು, ಇದಕ್ಕೆ ₹72,000 ತೆರಿಗೆಯನ್ನು (18%) ಸೇರಿಸಲಾಗಿದೆ. ಒಟ್ಟಾರೆ ಪಾವತಿಸಬೇಕಾದ ಅಂತಿಮ ಮೊತ್ತ ₹4,72,000 ಆಗಿರುತ್ತದೆ. ನಿಮ್ಮ ಹೊಸ ಕಾರಿನ ಪ್ರಯಾಣವು ಅತ್ಯಂತ ಸುಖಕರ ಹಾಗೂ ಸುರಕ್ಷಿತವಾಗಿರಲಿ ಎಂದು ಹಾರೈಸುತ್ತೇವೆ!"
+      },
+      "whatsappMessage": "🚗 *INVOICE DETAILS / ಬಿಲ್ ವಿವರಗಳು* 🚗\n\n*Invoice No / ಬಿಲ್ ಸಂಖ್ಯೆ:* INV-1779378865529\n*Customer Name / ಗ್ರಾಹಕರ ಹೆಸರು:* Pavan Kumar R\n*Date / ದಿನಾಂಕ:* 21-05-2026\n\n----------------------------------\n*Items Purchased / ಖರೀದಿಸಿದ ವಸ್ತುಗಳು:*\n📦 *Car / ಕಾರು* (Qty: 1) - ₹4,00,000\n\n----------------------------------\n*Subtotal / ಉಪಮೊತ್ತ:* ₹4,00,000\n*Tax (18%) / ತೆರಿಗೆ:* ₹72,000\n*Total Amount / ಒಟ್ಟು ಮೊತ್ತ:* ₹4,72,000\n----------------------------------\n\n🎉 *Thank you for your purchase, Pavan Kumar R! Wishing you safe and happy drives in your new car!*\n\n🎉 *ಖರೀದಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು, ಪವನ್ ಕುಮಾರ್ ಆರ್! ನಿಮ್ಮ ಹೊಸ ಕಾರಿನ ಪ್ರಯಾಣ ಸುಖಕರ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿರಲಿ ಎಂದು ಹಾರೈಸುತ್ತೇವೆ!* 🙏"
+    },
+    "timestamp": "2026-05-21T15:54:37.739Z"
+  },
+  {
+    "id": "7f014e4a-8858-4cd8-8441-a24a41dec887",
+    "bill": {
+      "billId": "INV-1779429501830",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "Water",
+          "quantity": 1,
+          "price": 20
+        },
+        {
+          "name": "Cappuccino",
+          "quantity": 2,
+          "price": 100
+        },
+        {
+          "name": "Blueberry Muffin",
+          "quantity": 1,
+          "price": 100
+        },
+        {
+          "name": "Gel Pen (Black)",
+          "quantity": 2,
+          "price": 599
+        }
+      ],
+      "subtotal": 1518,
+      "tax": 273.24,
+      "total": 1791.24,
+      "date": "2026-05-22T05:58:21.830Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hi Pavan Kumar R! Here is a summary of your purchase today. You treated yourself to some refreshing drinks, a tasty blueberry muffin, and some quality writing instruments.",
+        "explanation": "Your purchase includes 1 bottle of Water for ₹20, 2 Cappuccinos for ₹200 (₹100 each), 1 Blueberry Muffin for ₹100, and 2 Black Gel Pens for ₹1,198 (₹599 each). This brings your subtotal to ₹1,518. With an added tax of ₹273.24, the final payable amount is ₹1,791.24."
+      },
+      "kannada": {
+        "summary": "ನಮಸ್ಕಾರ ಪವನ್ ಕುಮಾರ್ ಆರ್ ಅವರೇ! ಇಂದಿನ ನಿಮ್ಮ ಖರೀದಿಯ ಸಂಕ್ಷಿಪ್ತ ವಿವರ ಇಲ್ಲಿದೆ. ನೀವು ಕೆಲವು ಉತ್ತೇಜಕ ಪಾನೀಯಗಳು, ರುಚಿಕರವಾದ ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ ಮತ್ತು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಬರವಣಿಗೆಯ ಪೆನ್‌ಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ.",
+        "explanation": "ನಿಮ್ಮ ಖರೀದಿಯಲ್ಲಿ ₹20 ಮೌಲ್ಯದ 1 ನೀರಿನ ಬಾಟಲಿ, ₹200 ಮೌಲ್ಯದ 2 ಕ್ಯಾಪುಚಿನೋಗಳು (ಪ್ರತಿಯೊಂದಕ್ಕೆ ₹100), ₹100 ಮೌಲ್ಯದ 1 ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ ಮತ್ತು ₹1,198 ಮೌಲ್ಯದ 2 ಕಪ್ಪು ಜೆಲ್ ಪೆನ್‌ಗಳು (ಪ್ರತಿಯೊಂದಕ್ಕೆ ₹599) ಸೇರಿವೆ. ಇದರಿಂದ ನಿಮ್ಮ ಉಪಮೊತ್ತ ₹1,518 ಆಗುತ್ತದೆ. ಇದಕ್ಕೆ ₹273.24 ತೆರಿಗೆ ಸೇರಿದ ನಂತರ, ಒಟ್ಟು ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ ₹1,791.24 ಆಗಿದೆ."
+      },
+      "whatsappMessage": "🛍️ *Invoice / ಬಿಲ್ ರಶೀದಿ* 🛍️\n\n*Customer / ಗ್ರಾಹಕರು:* Pavan Kumar R\n*Bill ID / ಬಿಲ್ ಸಂಖ್ಯೆ:* INV-1779429501830\n*Date / ದಿನಾಂಕ:* 22-05-2026\n\n-----------------------------------\n*Items / ವಸ್ತುಗಳು:*\n💧 Water (1) : ₹20.00\n☕ Cappuccino (2) : ₹200.00\n🧁 Blueberry Muffin (1) : ₹100.00\n🖊️ Gel Pen (Black) (2) : ₹1,198.00\n-----------------------------------\n*Subtotal / ಉಪಮೊತ್ತ:* ₹1,518.00\n*Tax / ತೆರಿಗೆ:* ₹273.24\n*Total / ಒಟ್ಟು ಮೊತ್ತ:* ₹1,791.24\n-----------------------------------\n\nThank you for shopping with us! Have a wonderful day ahead! 😊\nನಮ್ಮಲ್ಲಿ ಖರೀದಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! ನಿಮ್ಮ ದಿನ ಶುಭವಾಗಿರಲಿ! 😊"
+    },
+    "timestamp": "2026-05-22T05:58:36.290Z"
+  },
+  {
+    "id": "03e47e7a-bd99-4b6a-bfa8-aee823d3b7a2",
+    "bill": {
+      "billId": "INV-1779440687506",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "Water",
+          "quantity": 1,
+          "price": 20
+        },
+        {
+          "name": "Cappuccino",
+          "quantity": 2,
+          "price": 100
+        },
+        {
+          "name": "Blueberry Muffin",
+          "quantity": 1,
+          "price": 100
+        },
+        {
+          "name": "Gel Pen (Black)",
+          "quantity": 2,
+          "price": 599
+        }
+      ],
+      "subtotal": 1518,
+      "tax": 273.24,
+      "total": 1791.24,
+      "date": "2026-05-22T09:04:47.506Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hello Pavan Kumar R! Thank you for shopping with us today. Your total bill amount is ₹1,791.24 (including taxes) for your purchase on May 22, 2026.",
+        "explanation": "Here is the breakdown of your purchase: You bought 1 bottle of Water (₹20), 2 cups of Cappuccino (₹200), 1 delicious Blueberry Muffin (₹100), and 2 premium Black Gel Pens (₹1,198). This brings your subtotal to ₹1,518.00. After adding the standard tax of ₹273.24, the final payable amount is ₹1,791.24."
+      },
+      "kannada": {
+        "summary": "ನಮಸ್ಕಾರ ಪವನ್ ಕುಮಾರ್ ಆರ್! ನಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ ಖರೀದಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ಮೇ 22, 2026 ರ ನಿಮ್ಮ ಖರೀದಿಯ ಒಟ್ಟು ಬಿಲ್ ಮೊತ್ತ ₹1,791.24 (ತೆರಿಗೆ ಸೇರಿದಂತೆ) ಆಗಿದೆ.",
+        "explanation": "ನಿಮ್ಮ ಖರೀದಿಯ ವಿವರಗಳು ಇಲ್ಲಿವೆ: ನೀವು 1 ನೀರಿನ ಬಾಟಲಿ (₹20), 2 ಕಪುಚಿನೋ ಕಾಫಿ (₹200), 1 ರುಚಿಕರವಾದ ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ (₹100) ಮತ್ತು 2 ಕಪ್ಪು ಜೆಲ್ ಪೆನ್ನುಗಳನ್ನು (₹1,198) ಖರೀದಿಸಿದ್ದೀರಿ. ಇದರ ಒಟ್ಟು ಮೊತ್ತ ₹1,518.00 ಆಗುತ್ತದೆ. ಇದಕ್ಕೆ ₹273.24 ತೆರಿಗೆಯನ್ನು ಸೇರಿಸಿದ ನಂತರ, ಅಂತಿಮ ಪಾವತಿ ಮೊತ್ತ ₹1,791.24 ಆಗುತ್ತದೆ."
+      },
+      "whatsappMessage": "🧾 *INVOICE / ರಸೀದಿ* 🧾\n\nDear/ಪ್ರಿಯ *Pavan Kumar R*,\nThank you for shopping with us! / ನಮ್ಮಲ್ಲಿ ಖರೀದಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! 🙏\n\n📅 *Date/ದಿನಾಂಕ:* 22-05-2026\n🆔 *Bill ID/ಬಿಲ್ ಐಡಿ:* INV-1779440687506\n\n🛍️ *Items Purchased / ಖರೀದಿಸಿದ ವಸ್ತುಗಳು:*\n• Water / ನೀರು (x1) - ₹20.00\n• Cappuccino / ಕಪುಚಿನೋ (x2) - ₹200.00\n• Blueberry Muffin / ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ (x1) - ₹100.00\n• Gel Pen (Black) / ಜೆಲ್ ಪೆನ್ (ಕಪ್ಪು) (x2) - ₹1,198.00\n\n-----------------------------------\n💵 *Subtotal / ಒಟ್ಟು ಮೊತ್ತ:* ₹1,518.00\n📝 *Tax / ತೆರಿಗೆ:* ₹273.24\n💰 *Grand Total / ಅಂತಿಮ ಮೊತ್ತ:* *₹1,791.24*\n-----------------------------------\n\n✨ *Thank you, Visit again! / ಧನ್ಯವಾದಗಳು, ಮತ್ತೊಮ್ಮೆ ಭೇಟಿ ನೀಡಿ!* ✨"
+    },
+    "timestamp": "2026-05-22T09:04:59.173Z"
+  },
+  {
+    "id": "891d0707-5118-4a7b-967c-69e2eaee5be4",
+    "bill": {
+      "billId": "INV-1779440894203",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "Water",
+          "quantity": 1,
+          "price": 20
+        },
+        {
+          "name": "Cappuccino",
+          "quantity": 2,
+          "price": 100
+        },
+        {
+          "name": "Blueberry Muffin",
+          "quantity": 1,
+          "price": 100
+        },
+        {
+          "name": "Gel Pen (Black)",
+          "quantity": 2,
+          "price": 599
+        }
+      ],
+      "subtotal": 1518,
+      "tax": 273.24,
+      "total": 1791.24,
+      "date": "2026-05-22T09:08:14.203Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Pavan Kumar R purchased items worth ₹1,791.24, including café refreshments and premium stationery.",
+        "explanation": "Hello Pavan! Thank you for shopping with us today. You picked up a refreshing bottle of water, two warm cappuccinos, and a delicious blueberry muffin to go with them. You also purchased two high-quality black gel pens. Your subtotal was ₹1,518.00, and with G.S.T/taxes of ₹273.24, the final bill amount is ₹1,791.24. We hope you enjoy your treats and your new pens!"
+      },
+      "kannada": {
+        "summary": "ಪವನ್ ಕುಮಾರ್ ಆರ್ ಅವರು ಒಟ್ಟು ₹1,791.24 ಮೌಲ್ಯದ ಕೆಫೆ ತಿಂಡಿ ತಿನಿಸುಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸಿದ್ದಾರೆ.",
+        "explanation": "ನಮಸ್ಕಾರ ಪವನ್ ಅವರೇ! ನಮ್ಮ ಅಂಗಡಿಗೆ ಭೇಟಿ ನೀಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ಇಂದು ನೀವು ಒಂದು ನೀರಿನ ಬಾಟಲಿ, ಎರಡು ಬಿಸಿ ಬಿಸಿಯಾದ ಕಪುಚಿನೋ ಕಾಫಿ, ಒಂದು ರುಚಿಕರವಾದ ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ ಹಾಗೂ ಎರಡು ಗುಣಮಟ್ಟದ ಕಪ್ಪು ಜೆಲ್ ಪೆನ್ನುಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ. ನಿಮ್ಮ ಬಿಲ್‌ನ ಉಪಮೊತ್ತ ₹1,518.00 ಆಗಿದ್ದು, ₹273.24 ತೆರಿಗೆಯೊಂದಿಗೆ ಒಟ್ಟು ಮೊತ್ತ ₹1,791.24 ಆಗಿದೆ. ನಿಮ್ಮ ಖರೀದಿ ನಿಮಗೆ ಸಂತಸ ತಂದಿದೆ ಎಂದು ನಂಬುತ್ತೇವೆ. ಮತ್ತೊಮ್ಮೆ ಭೇಟಿ ನೀಡಿ!"
+      },
+      "whatsappMessage": "📄 *INVOICE / ಬಿಲ್ ರಸೀದಿ* 📄\n\n*Customer / ಗ್ರಾಹಕರು:* Pavan Kumar R\n*Bill ID / ಬಿಲ್ ಐಡಿ:* INV-1779440894203\n*Date / ದಿನಾಂಕ:* 22-05-2026\n\n----------------------------------\n🛒 *Items Purchased / ಖರೀದಿಸಿದ ವಸ್ತುಗಳು:*\n----------------------------------\n💧 Water (1) - ₹20.00\n☕ Cappuccino (2) - ₹200.00\n🧁 Blueberry Muffin (1) - ₹100.00\n🖋️ Gel Pen (Black) (2) - ₹1,198.00\n\n----------------------------------\n*Subtotal / ಉಪಮೊತ್ತ:* ₹1,518.00\n*Tax / ತೆರಿಗೆ:* ₹273.24\n💰 *Total / ಒಟ್ಟು ಮೊತ್ತ: ₹1,791.24*\n----------------------------------\n\n🙏 *Thank you for shopping with us! Have a wonderful day!* 😊\n🙏 *ನಮ್ಮೊಂದಿಗೆ ಶಾಪಿಂಗ್ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! ನಿಮ್ಮ ದಿನ ಶುಭವಾಗಿರಲಿ!* 😊"
+    },
+    "timestamp": "2026-05-22T09:08:26.841Z"
+  },
+  {
+    "id": "766c8c42-d70f-4d86-8e12-aefe8f1a6036",
+    "bill": {
+      "billId": "INV-1779441057094",
+      "customerName": "Pavan Kumar R",
+      "items": [
+        {
+          "name": "Water",
+          "quantity": 1,
+          "price": 20
+        },
+        {
+          "name": "Cappuccino",
+          "quantity": 2,
+          "price": 100
+        },
+        {
+          "name": "Blueberry Muffin",
+          "quantity": 1,
+          "price": 100
+        },
+        {
+          "name": "Gel Pen (Black)",
+          "quantity": 2,
+          "price": 599
+        }
+      ],
+      "subtotal": 1518,
+      "tax": 273.24,
+      "total": 1791.24,
+      "date": "2026-05-22T09:10:57.094Z"
+    },
+    "ai": {
+      "english": {
+        "summary": "Hi Pavan Kumar R! Here is a summary of your purchase today. You bought 1 Water bottle, 2 hot Cappuccinos, a delicious Blueberry Muffin, and 2 premium Black Gel Pens.",
+        "explanation": "Your subtotal for these items comes to ₹1,518.00. With an added tax of ₹273.24, your final total is ₹1,791.24. It looks like you are all set for a productive work or study session with some great coffee, a tasty treat, and some quality writing pens! Thank you for shopping with us."
+      },
+      "kannada": {
+        "summary": "ನಮಸ್ಕಾರ ಪವನ್ ಕುಮಾರ್ ಆರ್ ಅವರೇ! ನಿಮ್ಮ ಇಂದಿನ ಖರೀದಿಯ ವಿವರ ಇಲ್ಲಿದೆ. ನೀವು 1 ವಾಟರ್ ಬಾಟಲ್, 2 ಬಿಸಿ ಕ್ಯಾಪುಚಿನೋ ಕಾಫಿ, 1 ರುಚಿಕರವಾದ ಬ್ಲೂಬೆರ್ರಿ ಮಫಿನ್ ಮತ್ತು 2 ಪ್ರೀಮಿಯಂ ಕಪ್ಪು ಜೆಲ್ ಪೆನ್‌ಗಳನ್ನು ಖರೀದಿಸಿದ್ದೀರಿ.",
+        "explanation": "ಈ ಎಲ್ಲ ವಸ್ತುಗಳ ಒಟ್ಟು ಮೊತ್ತ ₹1,518.00 ಆಗಿದ್ದು, ಅದಕ್ಕೆ ₹273.24 ತೆರಿಗೆಯನ್ನು ಸೇರಿಸಿ, ನಿಮ್ಮ ಅಂತಿಮ ಬಿಲ್ ₹1,791.24 ಆಗಿದೆ. ಉತ್ತಮ ಕಾಫಿ, ಬಾಯಲ್ಲಿ ನೀರೂರಿಸುವ ಮಫಿನ್ ಮತ್ತು ಬರೆಯಲು ಅತ್ಯುತ್ತಮ ಪೆನ್‌ಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಕೆಲಸ ಅಥವಾ ಓದಿನ ಸಮಯ ಸುಖಕರವಾಗಿರಲಿ ಎಂದು ಆಶಿಸುತ್ತೇವೆ! ನಮ್ಮ ಅಂಗಡಿಗೆ ಭೇಟಿ ನೀಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು."
+      },
+      "whatsappMessage": "📄 *Invoice / ಬಿಲ್ ರಶೀದಿ* 📄\n\n*Dear/ಆತ್ಮೀಯ* Pavan Kumar R,\n\nThank you for shopping with us! Here is your bill details:\nನಮ್ಮಲ್ಲಿ ಖರೀದಿ ಮಾಡಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು! ನಿಮ್ಮ ಬಿಲ್ ವಿವರಗಳು ಇಲ್ಲಿವೆ:\n\n*Bill ID / ಬಿಲ್ ಸಂಖ್ಯೆ:* INV-1779441057094\n*Date / ದಿನಾಂಕ:* 22-05-2026\n\n---------------------------------------------\n🛍️ *Items / ವಸ್ತುಗಳು:*\n• Water (1 Qty) : ₹20.00\n• Cappuccino (2 Qty) : ₹200.00\n• Blueberry Muffin (1 Qty) : ₹100.00\n• Gel Pen (Black) (2 Qty) : ₹1,198.00\n\n💵 *Subtotal / ಉಪಮೊತ್ತ:* ₹1,518.00\n✨ *Tax / ತೆರಿಗೆ:* ₹273.24\n💰 *Total Amount / ಒಟ್ಟು ಮೊತ್ತ:* ₹1,791.24\n---------------------------------------------\n\nWe hope you love your purchase! Have a fantastic day ahead! ☕️🧁📝\n\nನಿಮ್ಮ ಖರೀದಿ ನಿಮಗೆ ಇಷ್ಟವಾಗಿದೆಯೆಂದು ಭಾವಿಸುತ್ತೇವೆ! ನಿಮ್ಮ ದಿನ ಶುಭವಾಗಿರಲಿ! ☕️🧁📝"
+    },
+    "timestamp": "2026-05-22T09:11:06.557Z"
+  }
+]
